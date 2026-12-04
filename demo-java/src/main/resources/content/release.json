@@ -1,159 +1,318 @@
 {
   "schemaVersion": "1.0",
-  "releaseId": "r-demo-01",
+  "releaseId": "r-inc1-01",
   "manual": {
-    "manualId": "m-demo",
+    "manualId": "m-ac500",
     "productName": "云净智能空气净化器",
     "model": "AC-500 Pro",
-    "purpose": "适用于家用场景的空气过滤与净化",
+    "purpose": "专为 30–45 m² 居住与办公空间设计的长效空气过滤与净化设备。融合 360° 微孔环吸风道、H13 级四层复合滤芯与低噪直流无刷变频风机，快速滤除 PM2.5 细颗粒物、花粉过敏原及甲醛异味。",
+    "scope": "适用于卧室、客厅、书房、母婴房及独立办公室等室内干燥环境。",
     "version": "V1.2",
     "status": "published",
+    "highlights": [
+      { "value": "400 m³/h", "label": "颗粒物洁净空气量 CADR" },
+      { "value": "99.97%", "label": "H13 级四层复合精滤" },
+      { "value": "32 dB(A)", "label": "夜间轻音无扰睡眠档" }
+    ],
     "parameters": [
-      { "name": "额定电压", "value": "220 V ~/50 Hz" },
-      { "name": "额定功率", "value": "45 W" },
-      { "name": "适用面积", "value": "30–45 m²" },
+      { "name": "额定电压与频率", "value": "220 V~ / 50 Hz" },
+      { "name": "额定输入功率", "value": "45 W（待机 ≤ 1.5 W）" },
+      { "name": "适用净化面积", "value": "30 – 45 m²" },
       { "name": "颗粒物 CADR", "value": "400 m³/h" },
       { "name": "甲醛 CADR", "value": "180 m³/h" },
-      { "name": "噪音", "value": "32–54 dB(A)" },
-      { "name": "整机尺寸", "value": "300 × 300 × 680 mm" },
-      { "name": "净重", "value": "7.5 kg" }
+      { "name": "累计净化量 CCM", "value": "P4 级 / F4 级（新国标最高级）" },
+      { "name": "运行声功率级噪音", "value": "32 – 54 dB(A)" },
+      { "name": "工作环境温湿度", "value": "5 °C – 40 °C  /  ≤ 85% RH" },
+      { "name": "整机外形尺寸", "value": "300 × 300 × 680 mm" },
+      { "name": "整机净重", "value": "7.5 kg（含复合滤芯）" }
     ]
   },
-  "features": { "search": true, "i18n": true, "guide": true, "feedback": true, "media": true },
+  "features": {
+    "increment1": true,
+    "media": false,
+    "video": false,
+    "search": false,
+    "i18n": false
+  },
   "chapters": [
     { "chapterId": "c-overview", "parentId": null, "titleKey": "overview", "orderNo": 1 },
     { "chapterId": "c-parts", "parentId": "c-overview", "titleKey": "parts", "orderNo": 1 },
+    { "chapterId": "c-parts-panel", "parentId": "c-parts", "titleKey": "partsPanel", "orderNo": 1 },
     { "chapterId": "c-safety", "parentId": null, "titleKey": "safety", "orderNo": 2 },
-    { "chapterId": "c-install", "parentId": null, "titleKey": "install", "orderNo": 3 },
-    { "chapterId": "c-install-media", "parentId": "c-install", "titleKey": "installMedia", "orderNo": 1 },
-    { "chapterId": "c-install-guide", "parentId": "c-install", "titleKey": "installGuide", "orderNo": 2 },
-    { "chapterId": "c-faq", "parentId": null, "titleKey": "faq", "orderNo": 4 },
-    { "chapterId": "c-trouble", "parentId": null, "titleKey": "trouble", "orderNo": 5 }
-  ],
-  "blocks": [
-    { "blockId": "b-ov-1", "chapterId": "c-overview", "type": "text", "orderNo": 1 },
-    { "blockId": "b-ov-2", "chapterId": "c-overview", "type": "text", "orderNo": 2 },
-    { "blockId": "b-ov-img", "chapterId": "c-overview", "type": "image", "orderNo": 3, "mediaId": "img-product" },
-    { "blockId": "b-part-1", "chapterId": "c-parts", "type": "text", "orderNo": 1 },
-    { "blockId": "b-part-img", "chapterId": "c-parts", "type": "image", "orderNo": 2, "mediaId": "img-parts" },
-    { "blockId": "b-part-2", "chapterId": "c-parts", "type": "text", "orderNo": 3 },
-    { "blockId": "b-sf-warn", "chapterId": "c-safety", "type": "text", "orderNo": 1, "warningLevel": "warning" },
-    { "blockId": "b-sf-caution", "chapterId": "c-safety", "type": "text", "orderNo": 2, "warningLevel": "caution" },
-    { "blockId": "b-sf-note", "chapterId": "c-safety", "type": "text", "orderNo": 3, "warningLevel": "note" },
-    { "blockId": "b-sf-2", "chapterId": "c-safety", "type": "text", "orderNo": 4 },
-    { "blockId": "b-in-step1", "chapterId": "c-install", "type": "step", "orderNo": 1, "stepId": "s1", "mediaId": "img-step1" },
-    { "blockId": "b-in-step2", "chapterId": "c-install", "type": "step", "orderNo": 2, "stepId": "s2" },
-    { "blockId": "b-in-step3", "chapterId": "c-install", "type": "step", "orderNo": 3, "stepId": "s3" },
-    { "blockId": "b-in-step4", "chapterId": "c-install", "type": "step", "orderNo": 4, "stepId": "s4", "mediaId": "img-step3" },
-    { "blockId": "b-im-text", "chapterId": "c-install-media", "type": "text", "orderNo": 1 },
-    { "blockId": "b-im-video", "chapterId": "c-install-media", "type": "video", "orderNo": 2, "mediaId": "vid-install" },
-    { "blockId": "b-im-anim", "chapterId": "c-install-media", "type": "animation", "orderNo": 3, "mediaId": "anim-filter", "stepId": "s2" },
-    { "blockId": "b-ig-text", "chapterId": "c-install-guide", "type": "text", "orderNo": 1 },
-    { "blockId": "b-faq-1", "chapterId": "c-faq", "type": "faq", "orderNo": 1, "topic": "filter", "answerBlockId": "b-faq-1a" },
-    { "blockId": "b-faq-1a", "chapterId": "c-faq", "type": "text", "orderNo": 11 },
-    { "blockId": "b-faq-2", "chapterId": "c-faq", "type": "faq", "orderNo": 2, "topic": "filter", "answerBlockId": "b-faq-2a" },
-    { "blockId": "b-faq-2a", "chapterId": "c-faq", "type": "text", "orderNo": 12 },
-    { "blockId": "b-faq-3", "chapterId": "c-faq", "type": "faq", "orderNo": 3, "topic": "noise", "answerBlockId": "b-faq-3a" },
-    { "blockId": "b-faq-3a", "chapterId": "c-faq", "type": "text", "orderNo": 13 },
-    { "blockId": "b-faq-4", "chapterId": "c-faq", "type": "faq", "orderNo": 4, "topic": "wifi", "answerBlockId": "b-faq-4a" },
-    { "blockId": "b-faq-4a", "chapterId": "c-faq", "type": "text", "orderNo": 14 },
-    { "blockId": "b-tr-1", "chapterId": "c-trouble", "type": "text", "orderNo": 1 },
-    { "blockId": "b-tr-video", "chapterId": "c-trouble", "type": "video", "orderNo": 2, "mediaId": "vid-trouble" },
-    { "blockId": "b-tr-2", "chapterId": "c-trouble", "type": "step", "orderNo": 3, "stepId": "t1" }
-  ],
-  "media": [
-    { "mediaId": "img-product", "url": "assets/product.png", "format": "png", "width": 640, "height": 420 },
-    { "mediaId": "img-parts", "url": "assets/parts.png", "format": "png", "width": 640, "height": 420, "hotspots": [
-      { "x": 0.28, "y": 0.31, "targetBlockId": "b-part-2" },
-      { "x": 0.50, "y": 0.60, "targetBlockId": "b-part-2" }
-    ]},
-    { "mediaId": "img-step1", "url": "assets/step1.png", "format": "png", "width": 480, "height": 320 },
-    { "mediaId": "img-step3", "url": "assets/step3.png", "format": "png", "width": 480, "height": 320 },
-    { "mediaId": "vid-install", "url": "", "poster": "assets/poster.png", "format": "mp4", "duration": 185 },
-    { "mediaId": "anim-filter", "url": "assets/anim_0.png", "format": "png", "width": 480, "height": 320, "segments": [
-      { "stepId": "s2", "from": 0, "to": 3, "loop": true }
-    ]},
-    { "mediaId": "vid-trouble", "url": "", "poster": "assets/poster.png", "format": "mp4", "duration": 96 }
+    { "chapterId": "c-operation", "parentId": null, "titleKey": "operation", "orderNo": 3 },
+    { "chapterId": "c-operation-care", "parentId": "c-operation", "titleKey": "operationCare", "orderNo": 1 }
   ],
   "chapterTitleDict": {
-    "zh-CN": { "overview": "产品概述", "parts": "部件说明", "safety": "安全事项", "install": "安装步骤", "installMedia": "安装视频与动画", "installGuide": "安装指引", "faq": "常见问题", "trouble": "故障排除" },
-    "en": { "overview": "Overview", "parts": "Parts", "safety": "Safety", "install": "Installation", "installMedia": "Installation Video & Animation", "installGuide": "Guided Installation", "faq": "FAQ", "trouble": "Troubleshooting" }
+    "zh-CN": {
+      "overview": "产品概述与参数",
+      "parts": "功能与部件说明",
+      "partsPanel": "按键与指示灯详解",
+      "safety": "安全注意事项",
+      "operation": "基础操作说明",
+      "operationCare": "日常保养与存放"
+    }
   },
   "uiDict": {
     "zh-CN": {
-      "searchHint": "搜索关键词，如：滤网、安装（回车立即搜索）",
-      "contents": "目录", "noResults": "未找到相关内容", "suggestions": "您可能想找：", "hits": "处命中",
-      "missingTranslation": "该段暂未翻译（已回退中文 / BR-02）",
-      "guide": "分步指引", "guideStart": "开始安装指引", "guidePrev": "上一步", "guideNext": "下一步", "guideExit": "退出指引",
-      "feedback": "使用反馈", "feedbackHint": "请描述您的问题或建议（10–500字）", "feedbackSubmit": "提交反馈",
-      "feedbackSaved": "已保存，待同步", "feedbackAcked": "提交成功", "feedbackLenErr": "内容长度须为10至500字",
-      "step": "步骤", "params": "技术参数", "videoTip": "点击封面加载视频（演示模式）",
-      "videoDemo": "演示模式：实际为 MP4 H.264 文件，此处为计时模拟",
-      "animTip": "动画演示 · 循环当前片段（与步骤 s2 同步）",
-      "zoomTip": "点击图片放大", "hotspotTip": "查看部件说明",
-      "dark": "深色", "light": "浅色"
-    },
-    "en": {
-      "searchHint": "Search, e.g. filter / install (Enter to search)",
-      "contents": "Contents", "noResults": "No results found", "suggestions": "You may want:", "hits": "hits",
-      "missingTranslation": "Not yet translated (Chinese shown / BR-02)",
-      "guide": "Guided install", "guideStart": "Start guided install", "guidePrev": "Previous", "guideNext": "Next", "guideExit": "Exit guide",
-      "feedback": "Feedback", "feedbackHint": "Describe your issue (10–500 chars)", "feedbackSubmit": "Submit",
-      "feedbackSaved": "Saved, pending sync", "feedbackAcked": "Submitted", "feedbackLenErr": "Length must be 10–500 characters",
-      "step": "Step", "params": "Specifications", "videoTip": "Click poster to load video (demo)",
-      "videoDemo": "Demo mode: actual file is MP4 H.264, simulated timing here",
-      "animTip": "Animation · loops current segment (synced with step s2)",
-      "zoomTip": "Click to zoom", "hotspotTip": "Part details",
-      "dark": "Dark", "light": "Light"
+      "paramsTitle": "技术规格参数",
+      "paramsSub": "与机身铭牌核对一致 · 共 10 项",
+      "jumpParts": "浏览功能与部件",
+      "jumpSafety": "阅读安全注意事项",
+      "quickAnchor": "部件快速索引（点击名称直达说明并高亮）",
+      "posLabel": "所在位置",
+      "roleLabel": "功能作用",
+      "tipLabel": "操作提示"
     }
   },
+  "blocks": [
+    { "blockId": "b-ov-scope", "chapterId": "c-overview", "type": "list", "orderNo": 1 },
+    { "blockId": "b-ov-warn", "chapterId": "c-overview", "type": "text", "orderNo": 2, "warningLevel": "warning" },
+
+    { "blockId": "b-part-intro", "chapterId": "c-parts", "type": "text", "orderNo": 1 },
+    { "blockId": "b-part-1", "chapterId": "c-parts", "type": "part", "orderNo": 2, "partIndex": 1 },
+    { "blockId": "b-part-2", "chapterId": "c-parts", "type": "part", "orderNo": 3, "partIndex": 2 },
+    { "blockId": "b-part-3", "chapterId": "c-parts", "type": "part", "orderNo": 4, "partIndex": 3 },
+    { "blockId": "b-part-4", "chapterId": "c-parts", "type": "part", "orderNo": 5, "partIndex": 4 },
+    { "blockId": "b-part-5", "chapterId": "c-parts", "type": "part", "orderNo": 6, "partIndex": 5 },
+    { "blockId": "b-part-6", "chapterId": "c-parts", "type": "part", "orderNo": 7, "partIndex": 6 },
+    { "blockId": "b-part-7", "chapterId": "c-parts", "type": "part", "orderNo": 8, "partIndex": 7 },
+
+    { "blockId": "b-pp-keys", "chapterId": "c-parts-panel", "type": "list", "orderNo": 1 },
+    { "blockId": "b-pp-ring", "chapterId": "c-parts-panel", "type": "list", "orderNo": 2 },
+    { "blockId": "b-pp-note", "chapterId": "c-parts-panel", "type": "text", "orderNo": 3, "warningLevel": "note" },
+
+    { "blockId": "b-sf-caution1", "chapterId": "c-safety", "type": "text", "orderNo": 3, "warningLevel": "caution" },
+    { "blockId": "b-sf-warn1", "chapterId": "c-safety", "type": "text", "orderNo": 1, "warningLevel": "warning" },
+    { "blockId": "b-sf-warn2", "chapterId": "c-safety", "type": "text", "orderNo": 2, "warningLevel": "warning" },
+    { "blockId": "b-sf-caution2", "chapterId": "c-safety", "type": "text", "orderNo": 4, "warningLevel": "caution" },
+    { "blockId": "b-sf-note1", "chapterId": "c-safety", "type": "text", "orderNo": 5, "warningLevel": "note" },
+    { "blockId": "b-sf-note2", "chapterId": "c-safety", "type": "text", "orderNo": 6, "warningLevel": "note" },
+
+    { "blockId": "b-op-1", "chapterId": "c-operation", "type": "step_text", "orderNo": 1 },
+    { "blockId": "b-op-2", "chapterId": "c-operation", "type": "step_text", "orderNo": 2 },
+    { "blockId": "b-op-3", "chapterId": "c-operation", "type": "step_text", "orderNo": 3 },
+    { "blockId": "b-op-4", "chapterId": "c-operation", "type": "step_text", "orderNo": 4 },
+
+    { "blockId": "b-care-list", "chapterId": "c-operation-care", "type": "list", "orderNo": 1 },
+    { "blockId": "b-care-caution", "chapterId": "c-operation-care", "type": "text", "orderNo": 2, "warningLevel": "caution" }
+  ],
   "i18n": [
-    { "textId": "t-001", "blockId": "b-ov-1", "lang": "zh-CN", "content": "感谢您购买云净智能空气净化器。本机采用四层复合滤网与直流无刷电机，可高效去除颗粒物、甲醛及异味，适用于30至45平方米的家居环境。使用前请完整阅读本说明书。" },
-    { "textId": "t-001e", "blockId": "b-ov-1", "lang": "en", "content": "Thank you for purchasing the CloudPure Air Purifier. With a four-layer composite filter and a DC brushless motor, it removes particulates, formaldehyde and odors efficiently in rooms of 30–45 m². Please read this manual before use." },
-    { "textId": "t-002", "blockId": "b-ov-2", "lang": "zh-CN", "content": "本说明书包含产品概述、部件说明、安全事项、安装步骤、常见问题与故障排除。您可通过左侧目录导航，或使用顶部搜索框快速定位内容。" },
-    { "textId": "t-002e", "blockId": "b-ov-2", "lang": "en", "content": "This manual covers overview, parts, safety, installation, FAQ and troubleshooting. Navigate via the tree on the left, or use the search box on top." },
-    { "textId": "t-003", "blockId": "b-part-1", "lang": "zh-CN", "content": "整机主要部件如下：机身外壳、显示屏与触控面板、四层复合滤网（初效滤层、HEPA滤层、活性炭滤层、精效滤层）、直流无刷电机、涡轮风道、底座与万向轮、遥控器。" },
-    { "textId": "t-003e", "blockId": "b-part-1", "lang": "en", "content": "Main parts: housing, display and touch panel, four-layer composite filter (pre-filter, HEPA, activated carbon, fine filter), DC brushless motor, turbo duct, base with casters, and remote control." },
-    { "textId": "t-004", "blockId": "b-part-2", "lang": "zh-CN", "content": "滤网仓位于机身背部：按住两侧卡扣向外拉出后盖即可取出滤网。万向轮便于移动；触控面板可切换风速、模式与定时。图中的标注点可点击查看部件说明。" },
-    { "textId": "t-004e", "blockId": "b-part-2", "lang": "en", "content": "The filter compartment is at the rear: press the two clips and pull out the rear cover to remove the filter. Casters make it easy to move; the touch panel controls fan speed, mode and timer. Click the hotspots on the image for part details." },
-    { "textId": "t-005", "blockId": "b-sf-warn", "lang": "zh-CN", "content": "警告：禁止在浴室等潮湿环境或易燃气体附近使用本机；严禁自行拆解电机舱，否则可能导致触电或火灾。" },
-    { "textId": "t-005e", "blockId": "b-sf-warn", "lang": "en", "content": "WARNING: Do not use in humid places such as bathrooms or near flammable gases. Never disassemble the motor compartment; risk of electric shock or fire." },
-    { "textId": "t-006", "blockId": "b-sf-caution", "lang": "zh-CN", "content": "注意：移动机器前请先断电；请勿将异物插入出风口；儿童应在成人看护下使用。" },
-    { "textId": "t-006e", "blockId": "b-sf-caution", "lang": "en", "content": "CAUTION: Unplug before moving the unit. Keep foreign objects out of the air outlet. Children should use under adult supervision." },
-    { "textId": "t-007", "blockId": "b-sf-note", "lang": "zh-CN", "content": "提示：首次使用或更换滤网后，屏幕上的滤网寿命将自动重新计算；建议每隔3至6个月检查滤网状态。" },
-    { "textId": "t-007e", "blockId": "b-sf-note", "lang": "en", "content": "NOTE: Filter life recalculates automatically after first use or filter replacement. Check the filter every 3–6 months." },
-    { "textId": "t-008", "blockId": "b-sf-2", "lang": "zh-CN", "content": "若电源线破损，请停止使用并联系售后服务更换专用软线，不可自行接线。" },
-    { "textId": "t-008e", "blockId": "b-sf-2", "lang": "en", "content": "If the power cord is damaged, stop using the unit and contact after-sales service for a replacement cord. Do not rewire it yourself." },
-    { "textId": "t-009", "blockId": "b-in-step1", "lang": "zh-CN", "content": "开箱检查：取出主机、滤网、遥控器与电源线，核对装箱清单；将机器放置在平稳地面，四周预留至少30厘米空间。" },
-    { "textId": "t-009e", "blockId": "b-in-step1", "lang": "en", "content": "Unpack: take out the unit, filter, remote control and power cord, and check the packing list. Place the unit on level ground with at least 30 cm clearance around it." },
-    { "textId": "t-010", "blockId": "b-in-step2", "lang": "zh-CN", "content": "安装滤网：按住背部两侧卡扣取下后盖，撕开滤网包装袋，将滤网沿导轨推入机身后扣紧后盖。" },
-    { "textId": "t-010e", "blockId": "b-in-step2", "lang": "en", "content": "Install the filter: press the clips to remove the rear cover, unwrap the filter, slide it into the rails and reattach the cover." },
-    { "textId": "t-011", "blockId": "b-in-step3", "lang": "zh-CN", "content": "连接电源：将电源线一端插入机身底部插孔，另一端接入220 V插座，此时屏幕亮起并发出提示音。" },
-    { "textId": "t-011e", "blockId": "b-in-step3", "lang": "en", "content": "Connect power: plug one end into the socket at the bottom of the unit and the other into a 220 V outlet. The display lights up with a beep." },
-    { "textId": "t-012", "blockId": "b-in-step4", "lang": "zh-CN", "content": "开机设置：触控电源键开机，选择模式（自动/睡眠/强劲），配对遥控器后即可正常使用。" },
-    { "textId": "t-012e", "blockId": "b-in-step4", "lang": "en", "content": "Power on: touch the power key, choose a mode (Auto / Sleep / Turbo), pair the remote control and the unit is ready." },
-    { "textId": "t-013", "blockId": "b-im-text", "lang": "zh-CN", "content": "以下视频完整演示安装过程（约3分钟），动画演示滤网安装片段。点击封面开始加载。" },
-    { "textId": "t-014", "blockId": "b-ig-text", "lang": "zh-CN", "content": "如果您是首次安装，可以点击下方按钮，按分步指引逐步完成安装；指引与正文步骤使用同一套编号与配图。" },
-    { "textId": "t-014e", "blockId": "b-ig-text", "lang": "en", "content": "If this is your first installation, start the guided wizard below. The wizard reuses the same step numbers and images as the manual text." },
-    { "textId": "t-015", "blockId": "b-faq-1", "lang": "zh-CN", "content": "滤网多久更换一次？" },
-    { "textId": "t-015e", "blockId": "b-faq-1", "lang": "en", "content": "How often should the filter be replaced?" },
-    { "textId": "t-016", "blockId": "b-faq-1a", "lang": "zh-CN", "content": "一般情况下每6至12个月更换一次；屏幕滤网图标闪烁时提示需要更换。更换后长按滤网键3秒复位寿命计数。" },
-    { "textId": "t-016e", "blockId": "b-faq-1a", "lang": "en", "content": "Usually every 6–12 months; replace it when the filter icon blinks. After replacement, hold the filter key for 3 seconds to reset the counter." },
-    { "textId": "t-017", "blockId": "b-faq-2", "lang": "zh-CN", "content": "可以使用第三方滤网吗？" },
-    { "textId": "t-017e", "blockId": "b-faq-2", "lang": "en", "content": "Can I use third-party filters?" },
-    { "textId": "t-018", "blockId": "b-faq-2a", "lang": "zh-CN", "content": "建议使用原装复合滤网。第三方滤网可能影响净化效率并产生异响，且不在保修范围内。" },
-    { "textId": "t-018e", "blockId": "b-faq-2a", "lang": "en", "content": "We recommend original composite filters. Third-party filters may reduce efficiency, cause noise, and are not covered by the warranty." },
-    { "textId": "t-019", "blockId": "b-faq-3", "lang": "zh-CN", "content": "机器运行噪音变大怎么办？" },
-    { "textId": "t-019e", "blockId": "b-faq-3", "lang": "en", "content": "The unit is noisier than usual. What should I do?" },
-    { "textId": "t-020", "blockId": "b-faq-3a", "lang": "zh-CN", "content": "请检查滤网是否到期或受潮、后盖是否扣紧、机器是否放置平稳；若仍异常请参考故障排除章节。" },
-    { "textId": "t-020e", "blockId": "b-faq-3a", "lang": "en", "content": "Check whether the filter is due or damp, the rear cover is latched, and the unit stands level. If it persists, see Troubleshooting." },
-    { "textId": "t-021", "blockId": "b-faq-4", "lang": "zh-CN", "content": "如何连接手机App？" },
-    { "textId": "t-021e", "blockId": "b-faq-4", "lang": "en", "content": "How do I connect the mobile app?" },
-    { "textId": "t-022", "blockId": "b-faq-4a", "lang": "zh-CN", "content": "长按Wi-Fi键5秒进入配对模式，在App中选择设备并按提示输入家庭Wi-Fi密码即可。" },
-    { "textId": "t-022e", "blockId": "b-faq-4a", "lang": "en", "content": "Hold the Wi-Fi key for 5 seconds to enter pairing mode, select the device in the app and enter your home Wi-Fi password." },
-    { "textId": "t-023", "blockId": "b-tr-1", "lang": "zh-CN", "content": "常见故障包括：无法开机、风量明显变小、异味未去除、App连接失败。先按下方步骤自检，也可观看排障视频。" },
-    { "textId": "t-023e", "blockId": "b-tr-1", "lang": "en", "content": "Common issues: no power, weak airflow, lingering odor, app connection failure. Follow the self-check below or watch the troubleshooting video." },
-    { "textId": "t-024", "blockId": "b-tr-2", "lang": "zh-CN", "content": "自检步骤：① 检查电源插座与电源线连接；② 断电后取出滤网检查是否堵塞；③ 重新通电开机，若指示灯仍为红色请联系售后。" },
-    { "textId": "t-024e", "blockId": "b-tr-2", "lang": "en", "content": "Self-check: 1) check outlet and cord; 2) unplug and inspect the filter for clogging; 3) power on again; if the indicator stays red, contact after-sales." }
+    {
+      "textId": "t-ov-scope",
+      "blockId": "b-ov-scope",
+      "lang": "zh-CN",
+      "title": "适用场景与装箱清单",
+      "content": "开箱后请核对以下随机标准配件，并确认使用环境满足室内干燥通风要求：",
+      "bullets": [
+        "适用场景：30–45 m² 卧室、客厅、婴儿房、书房及办公室，针对新居装修甲醛、季节性花粉、宠物毛屑与二手烟雾。",
+        "标准装箱清单：云净 AC-500 Pro 主机 × 1 台、H13 四层复合滤芯 × 1 只（出厂预置在机舱内）、磁吸无线遥控器 × 1 只、专用三芯电源线 × 1 根。",
+        "不适用的特殊环境：浴室、泳池等高湿结露环境，或厨房无油烟机直排的高浓度油烟区域。"
+      ]
+    },
+    {
+      "textId": "t-ov-warn",
+      "blockId": "b-ov-warn",
+      "lang": "zh-CN",
+      "title": "首次通电前必读提醒",
+      "content": "出厂时四层复合滤芯密封在透明防潮塑封袋内。首次插电开机前，请务必打开机身背部舱盖取出滤芯并彻底撕除塑料保护袋，否则机器无法正常进风且可能引发电机过热保护。"
+    },
+
+    {
+      "textId": "t-part-intro",
+      "blockId": "b-part-intro",
+      "lang": "zh-CN",
+      "content": "整机共由 7 大核心功能部件组成，条目编号 01–07 与后续图文版结构图标注严格一一对应。点击上方任意部件名称可快速定位并高亮对应条目。"
+    },
+    {
+      "textId": "t-part-1",
+      "blockId": "b-part-1",
+      "lang": "zh-CN",
+      "title": "顶部触控面板与螺旋出风口",
+      "position": "机身顶部环形电容触控区及中央 20° 倾角导流格栅",
+      "role": "集成电源、运行模式、风速档位、童锁/滤网复位及 Wi-Fi 定时按键，洁净空气经螺旋格栅向上均匀循环。",
+      "tip": "轻触即可响应，无需用力按压；严禁在顶部格栅上方覆盖毛巾或摆放水杯等盛水容器。"
+    },
+    {
+      "textId": "t-part-2",
+      "blockId": "b-part-2",
+      "lang": "zh-CN",
+      "title": "OLED 空气质量数显屏",
+      "position": "机身正面中上部圆形高清视窗",
+      "role": "实时显示室内 PM2.5 浓度数值（001–999 μg/m³）、无线连接图标、童锁状态及绿/蓝/橙/红四色空气质量灯环。",
+      "tip": "切换至夜间“睡眠模式”3 秒后屏幕与灯环自动熄灭不扰眠，轻触任意按键可短暂唤醒查看。"
+    },
+    {
+      "textId": "t-part-3",
+      "blockId": "b-part-3",
+      "lang": "zh-CN",
+      "title": "高精度激光颗粒物传感器",
+      "position": "机身右侧中部独立检测仓小盖内",
+      "role": "持续采样空气中低至 0.3 μm 的微细颗粒物浓度，在自动模式下毫秒级联动调节风机转速。",
+      "tip": "建议每 2 个月抠开传感器护盖，用干棉签轻拭光学透镜与进气孔，防止灰尘堆积造成读数偏高。"
+    },
+    {
+      "textId": "t-part-4",
+      "blockId": "b-part-4",
+      "lang": "zh-CN",
+      "title": "四层一体式复合滤网仓",
+      "position": "机身中下部环吸机舱（按压背部左右卡扣开启后盖）",
+      "role": "容纳初效尼龙网 + H13 级 HEPA 滤纸 + 高碘值柱状活性炭 + 抗菌涂层一体式圆桶滤芯，实现 360° 无死角过滤。",
+      "tip": "舱盖内置微动安全保护开关，后盖未完全扣紧时整机自动断电停机并显示 E1 提示。"
+    },
+    {
+      "textId": "t-part-5",
+      "blockId": "b-part-5",
+      "lang": "zh-CN",
+      "title": "直流无刷变频电机与涡轮风道",
+      "position": "滤网仓正上方的密封动力舱内部",
+      "role": "提供最高 400 m³/h 的强劲洁净空气输出，同时将睡眠档运行噪音控制在 32 dB(A) 以下。",
+      "tip": "内部属于精密高压免维护组件，严禁用户自行拧开螺丝拆解或向风道内喷洒液体清洁剂。"
+    },
+    {
+      "textId": "t-part-6",
+      "blockId": "b-part-6",
+      "lang": "zh-CN",
+      "title": "内凹式电源接口与隐藏万向轮",
+      "position": "机身背部下端内凹插槽及底座四角",
+      "role": "品字形 AC 220V 内凹接口防止靠墙折损电源线；底座四角内置静音包胶万向轮，方便跨房间轻松推行。",
+      "tip": "移动机身或跨越门槛前请先关机并拔下电源插头，切勿直接拉拽电源软线拖动机器。"
+    },
+    {
+      "textId": "t-part-7",
+      "blockId": "b-part-7",
+      "lang": "zh-CN",
+      "title": "磁吸无线遥控器",
+      "position": "随机独立配件，平时可吸附于机身右侧中部金属磁吸区收纳",
+      "role": "支持 5 米范围内远距离控制开关机、自动/睡眠/强劲模式切换与 2h / 4h / 8h 定时关机。",
+      "tip": "首次使用前请抽除遥控器底部电池仓的透明绝缘片；更换电池请使用 CR2032 纽扣电池。"
+    },
+
+    {
+      "textId": "t-pp-keys",
+      "blockId": "b-pp-keys",
+      "lang": "zh-CN",
+      "title": "顶部电容触控按键定义",
+      "content": "顶部环形面板共设 5 枚背光触控键，操作响应伴有清脆蜂鸣音：",
+      "bullets": [
+        "电源键：轻触开机或关机待机；开机后传感器执行 10 秒预热自检。",
+        "模式键：在“自动模式（AUTO）— 睡眠模式（SLEEP）— 强劲模式（TURBO）”之间循环切换。",
+        "风速键：手动模式下依次切换一档（轻柔）、二档（标准）、三档（速净）风速。",
+        "童锁 / 滤网复位键：长按 3 秒锁定或解锁全部面板按键；滤芯到期换新后长按 5 秒清零复位滤芯寿命。",
+        "定时 / Wi-Fi 键：短按循环设定 2h / 4h / 8h 定时关机；长按 5 秒重置无线模块进入配网闪烁状态。"
+      ]
+    },
+    {
+      "textId": "t-pp-ring",
+      "blockId": "b-pp-ring",
+      "lang": "zh-CN",
+      "title": "四色空气质量灯环状态说明",
+      "content": "正面 OLED 外圈呼吸灯环依据实时 PM2.5 浓度自动变色：",
+      "bullets": [
+        "翠绿色（PM2.5 为 001 – 035 μg/m³）：空气质量优，自动模式下以一档静音节能运行。",
+        "晴空蓝（PM2.5 为 036 – 075 μg/m³）：空气质量良，自动模式下以二档平稳净化。",
+        "琥珀橙（PM2.5 为 076 – 150 μg/m³）：轻中度污染，自动模式下提速至中高档加速循环。",
+        "警示红（PM2.5 高于 150 μg/m³）：重度污染，自动模式下全速运转直至空气恢复洁净。"
+      ]
+    },
+    {
+      "textId": "t-pp-note",
+      "blockId": "b-pp-note",
+      "lang": "zh-CN",
+      "title": "超声波加湿器干扰提示",
+      "content": "若室内同时开启自来水超声波加湿器，加湿水雾中的矿物质微滴会被激光传感器识别为颗粒物，导致 PM2.5 读数飙升及红灯常亮，属正常物理光学特性而非机器故障。"
+    },
+
+    {
+      "textId": "t-sf-warn1",
+      "blockId": "b-sf-warn1",
+      "lang": "zh-CN",
+      "title": "严禁潮湿环境使用与拆解高压部件",
+      "content": "严禁在浴室、洗衣房等高湿结露环境或易燃易爆气体、挥发性有机溶剂附近使用本产品；严禁非专业售后人员拆解机身顶盖与电机动力舱，否则存在严重触电或火灾危险。"
+    },
+    {
+      "textId": "t-sf-warn2",
+      "blockId": "b-sf-warn2",
+      "lang": "zh-CN",
+      "title": "电源线束与用电规范",
+      "content": "必须使用额定 220 V~、50 Hz 独立接地插座，请勿与大功率电暖器共用劣质插线板。如发现电源软线破损、插头变形或异常发烫，须立即断电停用并联系官方售后更换专用线束。"
+    },
+    {
+      "textId": "t-sf-caution1",
+      "blockId": "b-sf-caution1",
+      "lang": "zh-CN",
+      "title": "移动、维护与儿童看护",
+      "content": "推行移动机器、拆装背部滤网盖或清洁机身前，必须先关机并拔下电源插头。请勿将手指、金属丝或纸片伸入进出风口缝隙，8 岁以下儿童应在成人监护下靠近操作。"
+    },
+    {
+      "textId": "t-sf-caution2",
+      "blockId": "b-sf-caution2",
+      "lang": "zh-CN",
+      "title": "周围摆放净空与热源隔离",
+      "content": "请将净化器放置在平整稳固的地面，机身四周距窗帘、墙壁或家具至少预留 30 cm，顶部出风口上方预留 50 cm 以上空间；远离明火、暖气片及阳光直射位置以防外壳老化变形。"
+    },
+    {
+      "textId": "t-sf-note1",
+      "blockId": "b-sf-note1",
+      "lang": "zh-CN",
+      "title": "复合滤芯更换与寿命管理",
+      "content": "当面板滤芯指示图标呈橙色闪烁时代表滤芯寿命不足 10%，请及时更换官方原装 AC-500 复合滤芯；H13 HEPA 与活性炭内芯严禁水洗，水洗将永久破坏静电驻极滤网结构。"
+    },
+    {
+      "textId": "t-sf-note2",
+      "blockId": "b-sf-note2",
+      "lang": "zh-CN",
+      "title": "新居除醛通风配合建议",
+      "content": "在新装修房间进行除甲醛净化时，建议白天开窗自然通风换气，夜间或关窗开空调期间开启净化器自动/强劲档持续循环吸附，可获得最佳净化效率。"
+    },
+
+    {
+      "textId": "t-op-1",
+      "blockId": "b-op-1",
+      "lang": "zh-CN",
+      "title": "开箱核对与机身定位",
+      "content": "取出净化器主机与配件包，将主机安置于平整地面，确保四周留有 ≥ 30 cm、顶部留有 ≥ 50 cm 的畅通进出风净空。"
+    },
+    {
+      "textId": "t-op-2",
+      "blockId": "b-op-2",
+      "lang": "zh-CN",
+      "title": "拆封复合滤芯并装回锁紧",
+      "content": "在未插电状态下按住背部两侧卡扣取下舱盖，取出复合滤芯并彻底撕除透明防潮塑料袋；确认拉环朝外沿底部导轨推入到底，重新扣紧背部舱盖直至听到咔哒声。"
+    },
+    {
+      "textId": "t-op-3",
+      "blockId": "b-op-3",
+      "lang": "zh-CN",
+      "title": "连接专用电源并自检待机",
+      "content": "将随机电源线品字端完全插入机身底部内凹电源孔，另一端接入 220 V~ 墙壁插座。蜂鸣器响一声代表通电自检正常，电源键呈微亮呼吸待机态。"
+    },
+    {
+      "textId": "t-op-4",
+      "blockId": "b-op-4",
+      "lang": "zh-CN",
+      "title": "轻触开机与选择运行模式",
+      "content": "轻触顶部中央电源键开机，10 秒预热后屏幕显示实时 PM2.5 浓度。日常建议保持 AUTO 智能自动模式，夜间就寝切换至 SLEEP 睡眠模式。"
+    },
+
+    {
+      "textId": "t-care-list",
+      "blockId": "b-care-list",
+      "lang": "zh-CN",
+      "title": "周期性清洁与长期停用存放要点",
+      "content": "遵循以下简单的定期清洁习惯，可长久维持满额净化风量与传感器精度：",
+      "bullets": [
+        "每 2–4 周：断电打开后盖取出滤芯，使用吸尘器软毛刷吸除最外层尼龙初效网表面的毛发与浮尘。",
+        "每 2 个月：打开机身右侧激光传感器小盖，用干棉签轻轻擦拭内部透镜与进出气孔。",
+        "每 6–12 个月：当滤芯寿命提示灯闪烁或出风出现异味时，整体更换新滤芯并长按复位键 5 秒。",
+        "长期停用：拔下电源插头，擦净机身表面，将干燥滤芯套袋密封，整机加盖防尘罩存放于阴凉干燥处。"
+      ]
+    },
+    {
+      "textId": "t-care-caution",
+      "blockId": "b-care-caution",
+      "lang": "zh-CN",
+      "title": "外壳擦拭溶剂禁忌",
+      "content": "清洁机身外壳及 OLED 视窗时请仅使用拧干的柔软超细纤维布，严禁使用酒精、汽油、天那水、去污粉或强酸强碱清洁剂，以免损伤表面涂层或引起屏幕雾化。"
+    }
   ]
 }

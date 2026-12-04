@@ -1,10 +1,10 @@
 # macOS
 .DS_Store
 
-# 验证截图与无头浏览器缓存（demo / demo-java 共用规则）
+# 验证截图缓存
 **/.shots/
 
-# Java 版：构建工具链、本地 Maven 仓库、构建产物、运行日志
+# Java 工程构建工具链、本地 Maven 仓库、构建产物、运行日志
 demo-java/.tools/
 demo-java/target/
 demo-java/logs/

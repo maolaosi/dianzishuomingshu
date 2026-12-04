@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
-<rect width="480" height="320" fill="#10243c"/>
-<rect x="150" y="40" width="180" height="240" rx="14" fill="#1d3a5c" stroke="#3d6ea8" stroke-width="2"/>
-<rect x="170" y="70" width="140" height="110" rx="8" fill="#2d5480"/>
-<text x="240" y="130" font-size="14" fill="#b8d4f2" text-anchor="middle">滤网推入导轨</text>
-<circle cx="240" cy="230" r="16" fill="#3d6ea8"/>
-<path d="M232 222 l20 8 -20 8 z" fill="#fff"/>
-<text x="240" y="300" font-size="12" fill="#7aa7d0" text-anchor="middle">动画占位（实际为分段帧序列）</text>
-</svg>

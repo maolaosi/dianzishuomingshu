@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
-<rect width="640" height="360" fill="#10151c"/>
-<circle cx="320" cy="180" r="46" fill="#22303f"/>
-<path d="M304 158 l46 22 -46 22 z" fill="#e8eef5"/>
-<text x="320" y="280" font-size="15" fill="#9fb2c8" text-anchor="middle">视频封面（点击加载）</text>
-</svg>
