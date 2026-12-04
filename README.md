@@ -1,4 +1,4 @@
-# 产品电子说明书系统
+# 产品电子说明书系统（第八组 · 软件工程实验）
 
 本项目采用 **增量开发模型** 构建随产品交付的桌面电子说明书系统（技术栈：**Java 21 · Swing/Java2D 极简无框视觉体系 · Spring IoC 四层架构 · Jackson**）。
 
@@ -18,7 +18,7 @@
 cd demo-java
 mvn clean package -DskipTests
 
-# 启动阅读界面（默认浅色 / 可选深色）
+# 启动阅读界面（浅色 / 深色）
 java -jar target/product-manual-demo-1.0.0.jar
 java -jar target/product-manual-demo-1.0.0.jar --dark
 
