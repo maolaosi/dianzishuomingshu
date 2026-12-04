@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320">
-<rect width="480" height="320" fill="#f2f6fb"/>
-<rect x="90" y="40" width="120" height="90" rx="10" fill="#fff" stroke="#1666d8" stroke-width="2"/>
-<rect x="270" y="40" width="120" height="90" rx="10" fill="#fff" stroke="#1666d8" stroke-width="2"/>
-<text x="150" y="92" font-size="13" fill="#40608c" text-anchor="middle">主机</text>
-<text x="330" y="92" font-size="13" fill="#40608c" text-anchor="middle">配件包</text>
-<rect x="80" y="180" width="320" height="90" rx="12" fill="#dbe9fb"/>
-<text x="240" y="232" font-size="14" fill="#40608c" text-anchor="middle">四周预留 ≥ 30 cm 空间</text>
-</svg>

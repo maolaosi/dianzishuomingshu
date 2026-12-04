@@ -1,11 +1,13 @@
 package com.group8.manual.service;
 
 import com.group8.manual.data.DataAdapter;
+import com.group8.manual.model.Models.I18nText;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
 import java.util.Map;
 
-/** 领域服务：界面词典与正文译文（说明书 3.5，BR-02 缺译文回退） */
+/** L3 领域服务：词条与界面文案读取（为增量5多语言预留统一接口） */
 @Service
 public class I18nService {
 
@@ -13,19 +15,38 @@ public class I18nService {
 
     public I18nService(DataAdapter data) { this.data = data; }
 
-    public record TextResult(String content, boolean missing) {}
+    public record TextView(
+            String title,
+            String content,
+            List<String> bullets,
+            String position,
+            String role,
+            String tip) {
 
-    /** 按块取译文：缺失时回退默认语言并标记 missing（不得把回退误记为切换失败） */
-    public TextResult text(String blockId, String lang) {
-        var hit = data.text(blockId, lang);
-        if (hit.isPresent()) return new TextResult(hit.get().content(), false);
-        var fallback = data.text(blockId, "zh-CN");
-        return new TextResult(fallback.map(t -> t.content()).orElse(""), lang != null && !lang.equals("zh-CN") && fallback.isPresent());
+        public static TextView of(I18nText t) {
+            if (t == null) return new TextView("", "", List.of(), "", "", "");
+            return new TextView(
+                    nz(t.title()),
+                    nz(t.content()),
+                    t.bullets() == null ? List.of() : t.bullets(),
+                    nz(t.position()),
+                    nz(t.role()),
+                    nz(t.tip()));
+        }
+
+        private static String nz(String s) { return s == null ? "" : s; }
     }
 
-    /** 界面词典：uiDict[lang][key]，缺失回退 zh-CN */
+    public TextView text(String blockId, String lang) {
+        return data.text(blockId, lang)
+                .or(() -> data.text(blockId, "zh-CN"))
+                .map(TextView::of)
+                .orElseGet(() -> TextView.of(null));
+    }
+
     public String ui(String key, String lang) {
         var dict = data.release().uiDict();
+        if (dict == null) return key;
         String v = dict.getOrDefault(lang, Map.of()).get(key);
         if (v == null) v = dict.getOrDefault("zh-CN", Map.of()).get(key);
         return v != null ? v : key;

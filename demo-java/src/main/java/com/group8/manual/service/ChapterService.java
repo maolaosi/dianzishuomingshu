@@ -11,7 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-/** 领域服务：章节数据 → 视图模型（说明书 3.1 ChapterService） */
+/** L3 领域服务：章节视图转换与层级路径计算（设计说明书 3.1 ChapterService） */
 @Service
 public class ChapterService {
 
@@ -19,7 +19,6 @@ public class ChapterService {
 
     public ChapterService(DataAdapter data) { this.data = data; }
 
-    /** 章节标题：按语言取词典键，缺失回退默认语言，再退 titleKey */
     public String title(Chapter chapter, String lang) {
         var dict = data.release().chapterTitleDict();
         String t = dict.getOrDefault(lang, Map.of()).get(chapter.titleKey());
@@ -28,8 +27,8 @@ public class ChapterService {
     }
 
     public record ChapterView(Chapter chapter, String title, List<Block> blocks) {}
+    public record Crumb(String chapterId, String title) {}
 
-    /** I02 getChapter：未知 ID 返回 NOT_FOUND；不跨版本拼接 */
     public Result<ChapterView> render(String chapterId, String lang, int requestId, int currentRequestId) {
         if (requestId != currentRequestId) {
             return Result.fail(ApiError.NOT_FOUND, "过期请求已丢弃", false);
@@ -39,12 +38,11 @@ public class ChapterService {
         return Result.ok(new ChapterView(ch, title(ch, lang), data.blocksOf(chapterId)), data.releaseId());
     }
 
-    /** C6 面包屑链 */
-    public List<String> breadcrumb(String chapterId, String lang) {
-        List<String> chain = new ArrayList<>();
+    public List<Crumb> breadcrumbs(String chapterId, String lang) {
+        List<Crumb> chain = new ArrayList<>();
         Chapter cur = data.chapter(chapterId).orElse(null);
         while (cur != null) {
-            chain.addFirst(title(cur, lang));
+            chain.addFirst(new Crumb(cur.chapterId(), title(cur, lang)));
             cur = cur.parentId() == null ? null : data.chapter(cur.parentId()).orElse(null);
         }
         return chain;
