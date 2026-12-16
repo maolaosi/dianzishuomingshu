@@ -1773,36 +1773,82 @@ mark.kw-mark {
 
 /* 手机与平板窄屏自适应（设计说明书 3.8.1 & SRS UR-27：抽屉目录 + 搜索框双行可见 + 无横向滚动） */
 @media (max-width: 768px) {
-  :root {
-    --topbar-h: 98px;
+  .topbar {
+    position: sticky;
+    top: 0;
+    height: auto;
+    min-height: 0;
+    flex-wrap: wrap;
+    padding: 8px 12px 10px;
+    row-gap: 8px;
+    column-gap: 6px;
   }
 
-  .topbar {
-    flex-wrap: wrap;
-    height: var(--topbar-h);
-    padding: 8px 12px;
-    align-content: space-between;
+  .app-shell {
+    padding-top: 0;
   }
 
   .topbar-left {
     order: 1;
+    flex: 1 1 0;
+    min-width: 0;
+    gap: 6px;
+  }
+
+  .brand-group {
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .brand-title {
+    font-size: 14.5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .topbar-right {
     order: 2;
+    flex-shrink: 0;
+    gap: 4px;
+  }
+
+  .lang-btn {
+    padding: 4px 9px;
+    font-size: 12px;
+  }
+
+  #theme-btn {
+    padding: 4px 7px;
+    font-size: 12px;
   }
 
   .topbar-center {
     order: 3;
     flex: 1 1 100%;
+    width: 100%;
     max-width: none;
   }
+
+  .search-dropdown {
+    min-width: 0;
+    width: 100%;
+    max-height: 62vh;
+  }
+
+  .wash-block {
+    scroll-margin-top: 112px;
+  }
+
   .brand-sub,
   .ver-tag {
     display: none;
   }
 
   .toc-sidebar {
+    top: 0;
+    bottom: 0;
+    z-index: 50;
+    padding-top: 8px;
     transform: translateX(-100%);
     width: min(276px, 82vw);
     box-shadow: none;
@@ -1816,9 +1862,9 @@ mark.kw-mark {
   .app-shell.mobile-toc-open .toc-backdrop {
     display: block;
     position: fixed;
-    inset: var(--topbar-h) 0 0 0;
-    background: rgba(17, 24, 39, 0.36);
-    z-index: 30;
+    inset: 0;
+    background: rgba(17, 24, 39, 0.38);
+    z-index: 45;
   }
 
   .reading-viewport {
