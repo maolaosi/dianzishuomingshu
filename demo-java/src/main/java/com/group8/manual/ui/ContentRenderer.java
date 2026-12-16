@@ -57,6 +57,7 @@ public class ContentRenderer {
     private final String lang;
     private final BiConsumer<String, String> onNavigateChapter;
     private final Consumer<String> onAnchorScroll;
+    private boolean multiCard;
 
     public ContentRenderer(DataAdapter data, ChapterService chapters, I18nService i18n,
                            Palette pal, String lang,
@@ -114,6 +115,7 @@ public class ContentRenderer {
 
         // 4. 逐块流式渲染正文
         List<Block> blocks = view.blocks();
+        multiCard = blocks.stream().filter(x -> "func_card".equals(x.type())).count() > 1;
         for (int i = 0; i < blocks.size(); i++) {
             Block b = blocks.get(i);
             boolean isLastStep = "step_text".equals(b.type())
@@ -347,6 +349,7 @@ public class ContentRenderer {
             return buildCallout(b, tv);
         }
         return switch (b.type()) {
+            case "func_card" -> new FunctionCard(b.frames() == null ? List.of() : b.frames(), tv, pal, multiCard);
             case "part" -> buildPartItem(b, tv);
             case "list" -> buildBulletList(tv);
             case "step_text" -> buildTimelineStep(b, tv, isLastStep);

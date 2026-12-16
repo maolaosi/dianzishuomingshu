@@ -144,7 +144,7 @@ public class ReaderFrame extends JFrame {
                 p);
         themeBtn.addActionListener(e -> toggleTheme());
 
-        JLabel ver = new JLabel(m.version() + " · 增量 1");
+        JLabel ver = new JLabel(m.version() + " · 增量 2");
         ver.setForeground(p.faint());
         ver.setFont(ver.getFont().deriveFont(Font.PLAIN, 12f));
         ver.setBorder(BorderFactory.createEmptyBorder(0, 0, 0, 6));

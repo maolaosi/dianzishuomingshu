@@ -60,7 +60,7 @@ public class TocPanel extends JPanel {
         list.add(Box.createVerticalGlue());
         add(list, BorderLayout.CENTER);
 
-        JLabel foot = new JLabel("增量 1 · " + data.releaseId() + " · 离线就绪");
+        JLabel foot = new JLabel("增量 2 · " + data.releaseId() + " · 离线就绪");
         foot.setForeground(pal.faint());
         foot.setFont(foot.getFont().deriveFont(Font.PLAIN, 11f));
         foot.setBorder(BorderFactory.createEmptyBorder(12, 28, 18, 16));

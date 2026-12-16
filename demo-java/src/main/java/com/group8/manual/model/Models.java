@@ -52,7 +52,8 @@ public final class Models {
             String type,
             int orderNo,
             String warningLevel,
-            Integer partIndex) {}
+            Integer partIndex,
+            List<String> frames) {}
 
     /** I18N_TEXT：支持正文、要点列表（UR-04）及部件“位置—作用—操作提示”三要素（UR-02） */
     @JsonIgnoreProperties(ignoreUnknown = true)

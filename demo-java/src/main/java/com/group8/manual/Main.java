@@ -120,7 +120,20 @@ public final class Main {
             check("V-04 [UR-04] 章节树无环且深度 ≤ 4 级（当前最大深度 " + data.maxChapterDepth() + " 级），正文行距 ≥ 1.5 倍",
                     data.maxChapterDepth() <= 4 && (1.0f + EditorialKit.LINE_SPACING_EXTRA) >= 1.5f);
 
-            System.out.println("[smoke] INCREMENT 1 ALL PASS");
+            List<Block> cards = data.release().blocks().stream().filter(b -> "func_card".equals(b.type())).toList();
+            boolean framesOk = !cards.isEmpty() && cards.stream().allMatch(b -> b.frames() != null && !b.frames().isEmpty()
+                    && b.frames().stream().allMatch(f -> Main.class.getResource("/" + f) != null));
+            check("V-06 [UR-06] 功能卡片 " + cards.size() + " 张，每张均配示意图且图片资源可加载", framesOk);
+            boolean stepsOk = cards.stream().allMatch(b -> {
+                var t = i18n.text(b.blockId(), "zh-CN");
+                return t.bullets() != null && !t.bullets().isEmpty() && t.bullets().size() <= 4
+                        && (b.frames().size() == 1 || b.frames().size() == t.bullets().size());
+            });
+            check("V-06b [UR-06] 每张卡片步骤 ≤ 4 步，图号与步骤号一一对应", stepsOk);
+            boolean shortOk = cards.stream().allMatch(b -> i18n.text(b.blockId(), "zh-CN").bullets().stream().allMatch(s -> s.length() <= 40));
+            check("V-04b [UR-04] 步骤短句化：每步 ≤ 40 字", shortOk);
+
+            System.out.println("[smoke] INCREMENT 1 + 2 ALL PASS");
             return 0;
         } catch (Exception e) {
             System.err.println("[smoke] FAILED: " + e.getMessage());
