@@ -1,0 +1,1668 @@
+{
+  "schemaVersion": "1.0",
+  "releaseId": "r-web-full-v1",
+  "manual": {
+    "manualId": "m-ac500",
+    "productName": "云净智能空气净化器",
+    "model": "AC-500 Pro",
+    "purpose": "适合 30–45 m² 的房间，去除 PM2.5、花粉和甲醛。",
+    "scope": "用于卧室、客厅、书房、办公室等室内干燥环境。",
+    "version": "V1.2",
+    "status": "published",
+    "highlights": [
+      {
+        "value": "400 m³/h",
+        "label": "颗粒物洁净空气量 CADR"
+      },
+      {
+        "value": "99.97%",
+        "label": "H13 级四层复合精滤"
+      },
+      {
+        "value": "32 dB(A)",
+        "label": "夜间轻音无扰睡眠档"
+      }
+    ],
+    "parameters": [
+      {
+        "name": "额定电压与频率",
+        "value": "220 V~ / 50 Hz"
+      },
+      {
+        "name": "额定输入功率",
+        "value": "45 W（待机 ≤ 1.5 W）"
+      },
+      {
+        "name": "适用净化面积",
+        "value": "30 – 45 m²"
+      },
+      {
+        "name": "颗粒物 CADR",
+        "value": "400 m³/h"
+      },
+      {
+        "name": "甲醛 CADR",
+        "value": "180 m³/h"
+      },
+      {
+        "name": "累计净化量 CCM",
+        "value": "P4 级 / F4 级（新国标最高级）"
+      },
+      {
+        "name": "运行声功率级噪音",
+        "value": "32 – 54 dB(A)"
+      },
+      {
+        "name": "工作环境温湿度",
+        "value": "5 °C – 40 °C  /  ≤ 85% RH"
+      },
+      {
+        "name": "整机外形尺寸",
+        "value": "300 × 300 × 680 mm"
+      },
+      {
+        "name": "整机净重",
+        "value": "7.5 kg（含复合滤芯）"
+      }
+    ]
+  },
+  "features": {
+    "increment1": true,
+    "media": true,
+    "video": true,
+    "search": true,
+    "i18n": true,
+    "increment2": true,
+    "increment4": true,
+    "increment5": true,
+    "increment3": true
+  },
+  "chapters": [
+    {
+      "chapterId": "c-safety",
+      "parentId": null,
+      "titleKey": "safety",
+      "orderNo": 1
+    },
+    {
+      "chapterId": "c-quick",
+      "parentId": null,
+      "titleKey": "quick",
+      "orderNo": 2
+    },
+    {
+      "chapterId": "c-func-setup",
+      "parentId": "c-quick",
+      "titleKey": "funcSetup",
+      "orderNo": 1
+    },
+    {
+      "chapterId": "c-func-power",
+      "parentId": "c-quick",
+      "titleKey": "funcPower",
+      "orderNo": 2
+    },
+    {
+      "chapterId": "c-func-ring",
+      "parentId": "c-quick",
+      "titleKey": "funcRing",
+      "orderNo": 3
+    },
+    {
+      "chapterId": "c-care",
+      "parentId": null,
+      "titleKey": "care",
+      "orderNo": 3
+    },
+    {
+      "chapterId": "c-func-filter",
+      "parentId": "c-care",
+      "titleKey": "funcFilter",
+      "orderNo": 1
+    },
+    {
+      "chapterId": "c-func-clean",
+      "parentId": "c-care",
+      "titleKey": "funcClean",
+      "orderNo": 2
+    },
+    {
+      "chapterId": "c-trouble",
+      "parentId": null,
+      "titleKey": "trouble",
+      "orderNo": 4
+    },
+    {
+      "chapterId": "c-overview",
+      "parentId": null,
+      "titleKey": "overview",
+      "orderNo": 5
+    },
+    {
+      "chapterId": "c-parts",
+      "parentId": "c-overview",
+      "titleKey": "parts",
+      "orderNo": 1
+    },
+    {
+      "chapterId": "c-faq",
+      "parentId": "c-trouble",
+      "titleKey": "faq",
+      "orderNo": 1
+    }
+  ],
+  "chapterTitleDict": {
+    "zh-CN": {
+      "safety": "安全须知",
+      "quick": "快速上手",
+      "funcSetup": "开箱与摆放",
+      "funcPower": "开机与切换模式",
+      "funcRing": "看懂灯环颜色",
+      "care": "保养",
+      "funcFilter": "更换滤芯",
+      "funcClean": "日常清洁",
+      "trouble": "常见问题",
+      "overview": "产品参数",
+      "parts": "部件一览",
+      "faq": "高频问答 FAQ"
+    },
+    "en": {
+      "safety": "Safety Instructions",
+      "quick": "Quick Start",
+      "funcSetup": "Unbox & Placement",
+      "funcPower": "Power On & Modes",
+      "funcRing": "Light Ring Colors",
+      "care": "Care & Maintenance",
+      "funcFilter": "Replace the Filter",
+      "funcClean": "Routine Cleaning",
+      "trouble": "Troubleshooting",
+      "faq": "FAQ (12 Questions)",
+      "overview": "Specifications",
+      "parts": "Parts Overview"
+    }
+  },
+  "uiDict": {
+    "zh-CN": {
+      "paramsTitle": "技术规格参数",
+      "paramsSub": "共 10 项",
+      "jumpParts": "查看部件",
+      "jumpSafety": "安全须知",
+      "quickAnchor": "部件",
+      "posLabel": "位置",
+      "roleLabel": "作用",
+      "tipLabel": "提示",
+      "diagramHint": "点击图上编号或下方部件名称，直接定位到说明并高亮（点击图片可放大查看）",
+      "zoomHint": "点击放大",
+      "lightboxZoomIn": "放大 +",
+      "lightboxZoomOut": "缩小 −",
+      "lightboxReset": "复位",
+      "lightboxClose": "关闭",
+      "stepPlay": "播放",
+      "stepPause": "暂停",
+      "stepPrev": "上一步",
+      "stepNext": "下一步",
+      "stepReplay": "重播",
+      "stepBadge": "步骤",
+      "cautionPrefix": "注意：",
+      "themeDark": "深色",
+      "themeLight": "浅色",
+      "offlineReady": "离线与移动端就绪",
+      "tocButton": "目录",
+      "searchPlaceholder": "搜索问题或功能（如：换滤芯、红灯、E1）",
+      "searchBtn": "搜索",
+      "searchClear": "清除",
+      "searchResultTitle": "搜索结果",
+      "searchBack": "关闭搜索，返回阅读",
+      "searchHitUnit": "处匹配",
+      "searchEmptyTitle": "未找到直接匹配的内容",
+      "searchEmptyHint": "你可以试试下面这些相近关键词或常用章节：",
+      "searchRecommendKeywords": "猜你想搜",
+      "searchRecommendChapters": "常用章节",
+      "faqIntro": "汇总日常使用最常遇到的 12 个问题，点击问题即可展开查看解答。",
+      "faqExpandAll": "全部展开",
+      "faqCollapseAll": "全部收起",
+      "brandSubSuffix": "电子说明书",
+      "verIncrement": "全增量版",
+      "langSwitchBtn": "English",
+      "langCurrentStatus": "当前语言：简体中文",
+      "fallbackBadge": "该段暂未翻译，已回退显示中文",
+      "warnTitle": "警告 WARNING",
+      "cautionTitle": "注意 CAUTION",
+      "noteTitle": "提示 NOTE",
+      "wizardOpenBtn": "分步向导",
+      "wizardPrev": "上一步",
+      "wizardNext": "下一步",
+      "wizardDone": "完成并退出",
+      "wizardExit": "退出向导",
+      "feedbackBtn": "提交使用反馈",
+      "feedbackTitle": "提交使用反馈",
+      "feedbackHint": "遇到看不懂或操作不顺的地方？欢迎告诉我们（10–500 字，自动关联当前章节）。",
+      "feedbackPlaceholder": "请输入您在使用本章节或产品时遇到的问题与建议（至少 10 个字）…",
+      "feedbackSubmit": "提交反馈",
+      "feedbackCancel": "收起",
+      "feedbackExport": "导出记录 CSV",
+      "feedbackErrLen": "请输入 10 到 500 字之间的反馈内容（当前字数：",
+      "feedbackSuccess": "反馈已保存到本地记录，感谢您的建议！",
+      "feedbackSavedCount": "本地已记录反馈",
+      "modeVideo": "▶ 视频演示",
+      "modeSlides": "图文分步",
+      "vidCoverHint": "点击封面加载并播放演示视频",
+      "vidPlay": "播放",
+      "vidPause": "暂停",
+      "vidBack10": "−10秒",
+      "vidFwd10": "+10秒",
+      "vidReplay": "重播",
+      "vidMute": "静音",
+      "vidUnmute": "取消静音",
+      "vidFullscreen": "全屏",
+      "vidExitFullscreen": "退出全屏",
+      "vidError": "视频资源加载异常，请稍后重试（下方文字步骤仍可正常查阅）",
+      "vidRetry": "重试加载"
+    },
+    "en": {
+      "paramsTitle": "Technical Specifications",
+      "paramsSub": "10 verified items matching rating plate",
+      "jumpParts": "View Parts",
+      "jumpSafety": "Safety Instructions",
+      "quickAnchor": "Parts Quick Index",
+      "posLabel": "Location",
+      "roleLabel": "Function",
+      "tipLabel": "Tip",
+      "diagramHint": "Click any numbered pin or part name below to jump to its details (click image to zoom).",
+      "zoomHint": "Zoom",
+      "lightboxZoomIn": "Zoom In +",
+      "lightboxZoomOut": "Zoom Out −",
+      "lightboxReset": "Reset",
+      "lightboxClose": "Close",
+      "stepPlay": "Play",
+      "stepPause": "Pause",
+      "stepPrev": "Previous",
+      "stepNext": "Next",
+      "stepReplay": "Replay",
+      "stepBadge": "Step",
+      "cautionPrefix": "Note: ",
+      "themeDark": "Dark",
+      "themeLight": "Light",
+      "offlineReady": "Offline & Mobile Ready",
+      "tocButton": "Contents",
+      "searchPlaceholder": "Search topics or issues (e.g. filter, red light, E1)",
+      "searchBtn": "Search",
+      "searchClear": "Clear",
+      "searchResultTitle": "Search Results",
+      "searchBack": "Close search",
+      "searchHitUnit": "matches",
+      "searchEmptyTitle": "No direct matches found",
+      "searchEmptyHint": "Try one of these related keywords or popular sections:",
+      "searchRecommendKeywords": "Suggested keywords",
+      "searchRecommendChapters": "Popular sections",
+      "faqIntro": "12 most common questions in daily use. Tap any question to view the answer.",
+      "faqExpandAll": "Expand all",
+      "faqCollapseAll": "Collapse all",
+      "brandSubSuffix": "User Manual",
+      "verIncrement": "Full Release",
+      "langSwitchBtn": "中文",
+      "langCurrentStatus": "Language: English",
+      "fallbackBadge": "Untranslated block — showing default language",
+      "warnTitle": "WARNING",
+      "cautionTitle": "CAUTION",
+      "noteTitle": "NOTE",
+      "wizardOpenBtn": "Step Guide",
+      "wizardPrev": "Previous",
+      "wizardNext": "Next",
+      "wizardDone": "Finish",
+      "wizardExit": "Exit Guide",
+      "feedbackBtn": "Send Feedback",
+      "feedbackTitle": "Send Manual Feedback",
+      "feedbackHint": "Found anything unclear in this section? Let us know (10–500 characters, auto-tagged with chapter).",
+      "feedbackPlaceholder": "Describe your question or suggestion for this section (10–500 characters)…",
+      "feedbackSubmit": "Submit",
+      "feedbackCancel": "Hide",
+      "feedbackExport": "Export CSV",
+      "feedbackErrLen": "Please enter between 10 and 500 characters (current: ",
+      "feedbackSuccess": "Feedback saved locally. Thank you!",
+      "feedbackSavedCount": "Saved feedback",
+      "modeVideo": "▶ Video Demo",
+      "modeSlides": "Step Images",
+      "vidCoverHint": "Click cover to load and play video demo",
+      "vidPlay": "Play",
+      "vidPause": "Pause",
+      "vidBack10": "−10s",
+      "vidFwd10": "+10s",
+      "vidReplay": "Replay",
+      "vidMute": "Mute",
+      "vidUnmute": "Unmute",
+      "vidFullscreen": "Fullscreen",
+      "vidExitFullscreen": "Exit Full",
+      "vidError": "Video failed to load. Please retry (text steps below remain available).",
+      "vidRetry": "Retry"
+    }
+  },
+  "blocks": [
+    {
+      "blockId": "b-part-diagram",
+      "chapterId": "c-parts",
+      "type": "diagram",
+      "orderNo": 0,
+      "frames": [
+        "media/filter/ref.png"
+      ],
+      "hotspots": [
+        {
+          "num": "01",
+          "targetBlockId": "b-part-1",
+          "x": 0.5,
+          "y": 0.135,
+          "lx": 0.21,
+          "ly": 0.135,
+          "side": "left"
+        },
+        {
+          "num": "02",
+          "targetBlockId": "b-part-2",
+          "x": 0.462,
+          "y": 0.295,
+          "lx": 0.21,
+          "ly": 0.295,
+          "side": "left"
+        },
+        {
+          "num": "05",
+          "targetBlockId": "b-part-5",
+          "x": 0.5,
+          "y": 0.445,
+          "lx": 0.21,
+          "ly": 0.465,
+          "side": "left"
+        },
+        {
+          "num": "04",
+          "targetBlockId": "b-part-4",
+          "x": 0.475,
+          "y": 0.68,
+          "lx": 0.21,
+          "ly": 0.68,
+          "side": "left"
+        },
+        {
+          "num": "03",
+          "targetBlockId": "b-part-3",
+          "x": 0.578,
+          "y": 0.36,
+          "lx": 0.79,
+          "ly": 0.25,
+          "side": "right"
+        },
+        {
+          "num": "07",
+          "targetBlockId": "b-part-7",
+          "x": 0.58,
+          "y": 0.495,
+          "lx": 0.79,
+          "ly": 0.495,
+          "side": "right"
+        },
+        {
+          "num": "06",
+          "targetBlockId": "b-part-6",
+          "x": 0.555,
+          "y": 0.895,
+          "lx": 0.79,
+          "ly": 0.855,
+          "side": "right"
+        }
+      ]
+    },
+    {
+      "blockId": "b-sf-1",
+      "chapterId": "c-safety",
+      "type": "text",
+      "orderNo": 1,
+      "warningLevel": "warning"
+    },
+    {
+      "blockId": "b-sf-2",
+      "chapterId": "c-safety",
+      "type": "text",
+      "orderNo": 2,
+      "warningLevel": "warning"
+    },
+    {
+      "blockId": "b-sf-3",
+      "chapterId": "c-safety",
+      "type": "text",
+      "orderNo": 3,
+      "warningLevel": "caution"
+    },
+    {
+      "blockId": "b-sf-4",
+      "chapterId": "c-safety",
+      "type": "text",
+      "orderNo": 4,
+      "warningLevel": "caution"
+    },
+    {
+      "blockId": "b-sf-5",
+      "chapterId": "c-safety",
+      "type": "text",
+      "orderNo": 5,
+      "warningLevel": "note"
+    },
+    {
+      "blockId": "b-sf-6",
+      "chapterId": "c-safety",
+      "type": "text",
+      "orderNo": 6,
+      "warningLevel": "note"
+    },
+    {
+      "blockId": "b-quick",
+      "chapterId": "c-quick",
+      "type": "list",
+      "orderNo": 1
+    },
+    {
+      "blockId": "b-func-setup",
+      "chapterId": "c-func-setup",
+      "type": "func_card",
+      "orderNo": 1,
+      "frames": [
+        "media/setup/setup1.png",
+        "media/setup/setup2.png",
+        "media/setup/setup3.png"
+      ],
+      "video": {
+        "src": "media/videos/install-setup.mp4",
+        "poster": "media/setup/setup1.png",
+        "durationSec": 12,
+        "stepSeconds": [
+          0,
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "blockId": "b-func-power",
+      "chapterId": "c-func-power",
+      "type": "func_card",
+      "orderNo": 1,
+      "frames": [
+        "media/power/power1.png",
+        "media/power/power2.png",
+        "media/power/power3.png"
+      ]
+    },
+    {
+      "blockId": "b-func-ring",
+      "chapterId": "c-func-ring",
+      "type": "func_card",
+      "orderNo": 1,
+      "frames": [
+        "media/ring/ring2.png",
+        "media/ring/ring1.png",
+        "media/ring/ring3.png",
+        "media/ring/ring4.png"
+      ]
+    },
+    {
+      "blockId": "b-care",
+      "chapterId": "c-care",
+      "type": "list",
+      "orderNo": 1
+    },
+    {
+      "blockId": "b-func-filter",
+      "chapterId": "c-func-filter",
+      "type": "func_card",
+      "orderNo": 1,
+      "frames": [
+        "media/filter/ref.png",
+        "media/filter/step2.png",
+        "media/filter/step3.png",
+        "media/filter/step4.png"
+      ],
+      "video": {
+        "src": "media/videos/replace-filter.mp4",
+        "poster": "media/filter/ref.png",
+        "durationSec": 16,
+        "stepSeconds": [
+          0,
+          4,
+          8,
+          12
+        ]
+      }
+    },
+    {
+      "blockId": "b-func-clean",
+      "chapterId": "c-func-clean",
+      "type": "func_card",
+      "orderNo": 1,
+      "frames": [
+        "media/clean/clean1.png",
+        "media/clean/clean2.png",
+        "media/clean/clean3.png"
+      ]
+    },
+    {
+      "blockId": "b-tr-1",
+      "chapterId": "c-trouble",
+      "type": "func_card",
+      "orderNo": 1,
+      "frames": [
+        "media/fault/fault1.png"
+      ],
+      "video": {
+        "src": "media/videos/fault-red.mp4",
+        "poster": "media/fault/fault1.png",
+        "durationSec": 12,
+        "stepSeconds": [
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "blockId": "b-tr-2",
+      "chapterId": "c-trouble",
+      "type": "func_card",
+      "orderNo": 2,
+      "frames": [
+        "media/fault/fault2.png"
+      ],
+      "video": {
+        "src": "media/videos/fault-airflow.mp4",
+        "poster": "media/fault/fault2.png",
+        "durationSec": 12,
+        "stepSeconds": [
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "blockId": "b-tr-3",
+      "chapterId": "c-trouble",
+      "type": "func_card",
+      "orderNo": 3,
+      "frames": [
+        "media/fault/fault3.png"
+      ],
+      "video": {
+        "src": "media/videos/fault-e1.mp4",
+        "poster": "media/fault/fault3.png",
+        "durationSec": 12,
+        "stepSeconds": [
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "blockId": "b-ov-box",
+      "chapterId": "c-overview",
+      "type": "list",
+      "orderNo": 1
+    },
+    {
+      "blockId": "b-ov-warn",
+      "chapterId": "c-overview",
+      "type": "text",
+      "orderNo": 2,
+      "warningLevel": "warning"
+    },
+    {
+      "blockId": "b-part-intro",
+      "chapterId": "c-parts",
+      "type": "text",
+      "orderNo": 1
+    },
+    {
+      "blockId": "b-part-1",
+      "chapterId": "c-parts",
+      "type": "part",
+      "orderNo": 2,
+      "partIndex": 1
+    },
+    {
+      "blockId": "b-part-2",
+      "chapterId": "c-parts",
+      "type": "part",
+      "orderNo": 3,
+      "partIndex": 2
+    },
+    {
+      "blockId": "b-part-3",
+      "chapterId": "c-parts",
+      "type": "part",
+      "orderNo": 4,
+      "partIndex": 3
+    },
+    {
+      "blockId": "b-part-4",
+      "chapterId": "c-parts",
+      "type": "part",
+      "orderNo": 5,
+      "partIndex": 4
+    },
+    {
+      "blockId": "b-part-5",
+      "chapterId": "c-parts",
+      "type": "part",
+      "orderNo": 6,
+      "partIndex": 5
+    },
+    {
+      "blockId": "b-part-6",
+      "chapterId": "c-parts",
+      "type": "part",
+      "orderNo": 7,
+      "partIndex": 6
+    },
+    {
+      "blockId": "b-part-7",
+      "chapterId": "c-parts",
+      "type": "part",
+      "orderNo": 8,
+      "partIndex": 7
+    },
+    {
+      "blockId": "b-faq-01",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 1,
+      "faqTopic": "开箱与日常使用"
+    },
+    {
+      "blockId": "b-faq-02",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 2,
+      "faqTopic": "开箱与日常使用"
+    },
+    {
+      "blockId": "b-faq-03",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 3,
+      "faqTopic": "开箱与日常使用"
+    },
+    {
+      "blockId": "b-faq-04",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 4,
+      "faqTopic": "开箱与日常使用"
+    },
+    {
+      "blockId": "b-faq-05",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 5,
+      "faqTopic": "开箱与日常使用"
+    },
+    {
+      "blockId": "b-faq-06",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 6,
+      "faqTopic": "滤芯与清洁保养"
+    },
+    {
+      "blockId": "b-faq-07",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 7,
+      "faqTopic": "滤芯与清洁保养"
+    },
+    {
+      "blockId": "b-faq-08",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 8,
+      "faqTopic": "滤芯与清洁保养"
+    },
+    {
+      "blockId": "b-faq-09",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 9,
+      "faqTopic": "滤芯与清洁保养"
+    },
+    {
+      "blockId": "b-faq-10",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 10,
+      "faqTopic": "现象与故障排查"
+    },
+    {
+      "blockId": "b-faq-11",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 11,
+      "faqTopic": "现象与故障排查"
+    },
+    {
+      "blockId": "b-faq-12",
+      "chapterId": "c-faq",
+      "type": "faq",
+      "orderNo": 12,
+      "faqTopic": "现象与故障排查"
+    }
+  ],
+  "i18n": [
+    {
+      "textId": "t-b-sf-1",
+      "blockId": "b-sf-1",
+      "lang": "zh-CN",
+      "title": "不要在潮湿的地方使用",
+      "content": "不要在浴室、洗衣房等潮湿处使用。不要自己拆开机器顶部和内部。",
+      "bullets": null,
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-sf-2",
+      "blockId": "b-sf-2",
+      "lang": "zh-CN",
+      "title": "注意用电安全",
+      "content": "使用 220 V 接地插座。电源线破损或发烫时，立即拔掉并联系售后。",
+      "bullets": null,
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-sf-3",
+      "blockId": "b-sf-3",
+      "lang": "zh-CN",
+      "title": "清洁或移动前先断电",
+      "content": "清洁、换滤芯、移动机器前，先关机并拔掉插头。不要把手指或杂物伸进出风口。儿童需在大人看护下使用。",
+      "bullets": null,
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-sf-4",
+      "blockId": "b-sf-4",
+      "lang": "zh-CN",
+      "title": "四周留出空间",
+      "content": "放在平稳地面上，四周离墙 30 cm 以上，顶部留 50 cm 以上，远离暖气和阳光直射。",
+      "bullets": null,
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-sf-5",
+      "blockId": "b-sf-5",
+      "lang": "zh-CN",
+      "title": "滤芯不能水洗",
+      "content": "滤芯水洗后会失效，脏了请直接更换原装滤芯。",
+      "bullets": null,
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-sf-6",
+      "blockId": "b-sf-6",
+      "lang": "zh-CN",
+      "title": "新装修房间",
+      "content": "白天开窗通风，晚上关窗时开净化器，除甲醛效果更好。",
+      "bullets": null,
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-quick",
+      "blockId": "b-quick",
+      "lang": "zh-CN",
+      "title": "三步开始使用",
+      "content": "",
+      "bullets": [
+        "开箱，撕掉滤芯的塑料袋，摆好机器。",
+        "轻触电源键开机，用自动模式即可。",
+        "看灯环颜色，了解当前空气好坏。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-func-setup",
+      "blockId": "b-func-setup",
+      "lang": "zh-CN",
+      "title": "开箱与摆放",
+      "content": "",
+      "bullets": [
+        "取出主机，核对配件：主机、滤芯、遥控器、电源线。",
+        "打开后盖，取出滤芯，撕掉塑料袋，再放回去扣好。",
+        "把机器放在平地上，四周离墙 30 cm 以上。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": "不撕掉塑料袋，机器无法进风，可能过热。"
+    },
+    {
+      "textId": "t-b-func-power",
+      "blockId": "b-func-power",
+      "lang": "zh-CN",
+      "title": "开机与切换模式",
+      "content": "",
+      "bullets": [
+        "插上电源，轻触顶部中间的电源键开机。",
+        "轻触模式键，切换：自动 → 睡眠 → 强劲。平时用自动模式。",
+        "睡觉时选睡眠模式，屏幕和灯会自动熄灭。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": "长按童锁键 3 秒可锁住按键，防止小孩误触。"
+    },
+    {
+      "textId": "t-b-func-ring",
+      "blockId": "b-func-ring",
+      "lang": "zh-CN",
+      "title": "看懂灯环颜色",
+      "content": "",
+      "bullets": [
+        "绿色：空气优，机器安静运行。",
+        "蓝色：空气良。",
+        "橙色：轻度污染，机器自动加速。",
+        "红色：重度污染，机器全速运行。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": "开着加湿器时，水雾可能让灯变红，这不是故障。"
+    },
+    {
+      "textId": "t-b-care",
+      "blockId": "b-care",
+      "lang": "zh-CN",
+      "title": "保养周期",
+      "content": "",
+      "bullets": [
+        "每 2–4 周：清洁进风网。",
+        "每 2 个月：擦一下传感器小孔。",
+        "每 6–12 个月：更换滤芯。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-func-filter",
+      "blockId": "b-func-filter",
+      "lang": "zh-CN",
+      "title": "更换滤芯",
+      "content": "",
+      "bullets": [
+        "屏幕上的滤芯图标闪烁，或出风有异味，就该换滤芯了。",
+        "关机拔电，按住背部两侧卡扣，取下后盖。",
+        "拉住拉环取出旧滤芯，放入新滤芯。",
+        "盖好后盖，插电，长按复位键 5 秒，图标停止闪烁即完成。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": "后盖没扣紧时机器不会启动，屏幕显示 E1。"
+    },
+    {
+      "textId": "t-b-func-clean",
+      "blockId": "b-func-clean",
+      "lang": "zh-CN",
+      "title": "日常清洁",
+      "content": "",
+      "bullets": [
+        "关机拔电，用拧干的软布擦机身和屏幕。",
+        "用软毛刷或吸尘器清理一圈进风网的灰尘。",
+        "每 2 个月用干棉签轻擦侧面的传感器小孔。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": "不要用酒精、汽油等清洁剂擦机身。"
+    },
+    {
+      "textId": "t-b-tr-1",
+      "blockId": "b-tr-1",
+      "lang": "zh-CN",
+      "title": "灯一直是红色",
+      "content": "",
+      "bullets": [
+        "看看附近是否开着加湿器，水雾会被误认为灰尘。",
+        "关掉加湿器或把它挪远，几分钟后颜色会恢复。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-tr-2",
+      "blockId": "b-tr-2",
+      "lang": "zh-CN",
+      "title": "风变小了",
+      "content": "",
+      "bullets": [
+        "清理进风网的灰尘。",
+        "检查滤芯是否太脏，太脏就更换。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-tr-3",
+      "blockId": "b-tr-3",
+      "lang": "zh-CN",
+      "title": "屏幕显示 E1，无法启动",
+      "content": "",
+      "bullets": [
+        "后盖没有扣紧。",
+        "按紧后盖，听到“咔哒”一声后重新开机。"
+      ],
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-ov-box",
+      "blockId": "b-ov-box",
+      "lang": "zh-CN",
+      "title": "包装清单",
+      "content": "",
+      "bullets": [
+        "主机 1 台",
+        "滤芯 1 个（已装在机器里）",
+        "遥控器 1 个",
+        "电源线 1 根"
+      ],
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-ov-warn",
+      "blockId": "b-ov-warn",
+      "lang": "zh-CN",
+      "title": "第一次使用前",
+      "content": "请先打开后盖，撕掉滤芯外面的塑料袋。",
+      "bullets": null,
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-part-intro",
+      "blockId": "b-part-intro",
+      "lang": "zh-CN",
+      "title": null,
+      "content": "机器共 7 个主要部件。点上方名称可直接跳到说明。",
+      "bullets": null,
+      "position": null,
+      "role": null,
+      "tip": null
+    },
+    {
+      "textId": "t-b-part-1",
+      "blockId": "b-part-1",
+      "lang": "zh-CN",
+      "title": "顶部触控面板",
+      "content": "",
+      "bullets": null,
+      "position": "机器顶部",
+      "role": "开关机、切换模式和风速",
+      "tip": "轻触即可，上面不要放水杯或盖毛巾。"
+    },
+    {
+      "textId": "t-b-part-2",
+      "blockId": "b-part-2",
+      "lang": "zh-CN",
+      "title": "显示屏",
+      "content": "",
+      "bullets": null,
+      "position": "机身正面上部",
+      "role": "显示空气质量和滤芯状态",
+      "tip": "睡眠模式下会自动熄灭，轻触按键可唤醒。"
+    },
+    {
+      "textId": "t-b-part-3",
+      "blockId": "b-part-3",
+      "lang": "zh-CN",
+      "title": "空气传感器",
+      "content": "",
+      "bullets": null,
+      "position": "机身右侧小盖内",
+      "role": "检测空气中的灰尘",
+      "tip": "每 2 个月用干棉签擦一次。"
+    },
+    {
+      "textId": "t-b-part-4",
+      "blockId": "b-part-4",
+      "lang": "zh-CN",
+      "title": "滤芯仓",
+      "content": "",
+      "bullets": null,
+      "position": "机身下部，打开后盖可见",
+      "role": "放置滤芯，过滤空气",
+      "tip": "后盖没扣紧时机器不启动（E1）。"
+    },
+    {
+      "textId": "t-b-part-5",
+      "blockId": "b-part-5",
+      "lang": "zh-CN",
+      "title": "风机",
+      "content": "",
+      "bullets": null,
+      "position": "滤芯仓上方，机器内部",
+      "role": "产生气流",
+      "tip": "无需维护，请勿自行拆开。"
+    },
+    {
+      "textId": "t-b-part-6",
+      "blockId": "b-part-6",
+      "lang": "zh-CN",
+      "title": "电源接口与滚轮",
+      "content": "",
+      "bullets": null,
+      "position": "机身背部底端",
+      "role": "接电源；方便移动",
+      "tip": "移动前先关机拔电，不要拽电源线拖机器。"
+    },
+    {
+      "textId": "t-b-part-7",
+      "blockId": "b-part-7",
+      "lang": "zh-CN",
+      "title": "遥控器",
+      "content": "",
+      "bullets": null,
+      "position": "可吸在机身右侧",
+      "role": "远程操作",
+      "tip": "第一次使用先抽掉电池绝缘片，电池型号 CR2032。"
+    },
+    {
+      "textId": "t-b-part-diagram",
+      "blockId": "b-part-diagram",
+      "lang": "zh-CN",
+      "title": "整机结构与部件标注",
+      "content": "点击图上任意部件标注，自动跳转到对应部件说明。"
+    },
+    {
+      "textId": "t-b-faq-01",
+      "blockId": "b-faq-01",
+      "lang": "zh-CN",
+      "title": "第一次开机前必须做什么？",
+      "content": "请先断电打开背部后盖，取出滤芯并撕掉外面的透明防潮塑料袋，再装回扣紧后盖，否则机器无法正常进风。",
+      "tip": "开箱与日常使用"
+    },
+    {
+      "textId": "t-b-faq-02",
+      "blockId": "b-faq-02",
+      "lang": "zh-CN",
+      "title": "机器放在房间什么位置效果最好？",
+      "content": "请放在平整地面上，机身四周离墙壁、窗帘或家具至少留出 30 cm，顶部出风口上方留出 50 cm 以上空间。",
+      "tip": "开箱与日常使用"
+    },
+    {
+      "textId": "t-b-faq-03",
+      "blockId": "b-faq-03",
+      "lang": "zh-CN",
+      "title": "平时开哪个运行模式最省心？",
+      "content": "日常建议保持“自动模式”，机器会根据空气质量自动调节风速；晚上睡觉时切换到“睡眠模式”，屏幕和灯环会自动熄灭且静音运行。",
+      "tip": "开箱与日常使用"
+    },
+    {
+      "textId": "t-b-faq-04",
+      "blockId": "b-faq-04",
+      "lang": "zh-CN",
+      "title": "怎么锁住面板按键，防止家里小孩或宠物误触？",
+      "content": "开机状态下长按顶部“童锁”键 3 秒即可锁定全部按键；需要解锁时，再次长按 3 秒即可恢复操作。",
+      "tip": "开箱与日常使用"
+    },
+    {
+      "textId": "t-b-faq-05",
+      "blockId": "b-faq-05",
+      "lang": "zh-CN",
+      "title": "遥控器没反应是怎么回事？",
+      "content": "第一次使用遥控器前，请先抽掉底部电池仓里的透明绝缘片；若长期使用后没电，更换一颗 CR2032 纽扣电池即可，不用时可吸附在机身右侧收纳。",
+      "tip": "开箱与日常使用"
+    },
+    {
+      "textId": "t-b-faq-06",
+      "blockId": "b-faq-06",
+      "lang": "zh-CN",
+      "title": "多久需要更换一次滤芯？",
+      "content": "一般每 6 到 12 个月更换一次。当屏幕上滤芯图标呈橙色闪烁，或者出风口出现明显异味时，就说明该换新滤芯了。",
+      "tip": "滤芯与清洁保养"
+    },
+    {
+      "textId": "t-b-faq-07",
+      "blockId": "b-faq-07",
+      "lang": "zh-CN",
+      "title": "换完新滤芯后，滤芯提示图标还在闪怎么办？",
+      "content": "换上新滤芯并插电开机后，需要长按面板上的“滤网复位”键 5 秒，听到提示音后滤芯寿命重新开始计算，图标就会熄灭。",
+      "tip": "滤芯与清洁保养"
+    },
+    {
+      "textId": "t-b-faq-08",
+      "blockId": "b-faq-08",
+      "lang": "zh-CN",
+      "title": "滤芯脏了可以用水冲洗晒干再用吗？",
+      "content": "不可以。复合滤芯水洗后会永久破坏内部过滤结构并滋生异味，表面浮尘只能用吸尘器软刷轻吸，到期请直接换新。",
+      "tip": "滤芯与清洁保养"
+    },
+    {
+      "textId": "t-b-faq-09",
+      "blockId": "b-faq-09",
+      "lang": "zh-CN",
+      "title": "机身外壳和侧面传感器平时怎么清洁？",
+      "content": "断电后用拧干的软布擦拭机身（切勿使用酒精或汽油）；每 2 个月抠开机身右侧传感器小盖，用干棉签轻轻擦拭内部透镜和进气孔。",
+      "tip": "滤芯与清洁保养"
+    },
+    {
+      "textId": "t-b-faq-10",
+      "blockId": "b-faq-10",
+      "lang": "zh-CN",
+      "title": "家里开着加湿器时，净化器为什么一直亮红灯？",
+      "content": "超声波加湿器喷出的自来水水雾微滴会被激光传感器识别为颗粒物，导致读数升高亮红灯，属于正常光学现象，把加湿器关掉或移远几分钟即可恢复。",
+      "tip": "现象与故障排查"
+    },
+    {
+      "textId": "t-b-faq-11",
+      "blockId": "b-faq-11",
+      "lang": "zh-CN",
+      "title": "屏幕显示 E1 而且按开机键没反应怎么办？",
+      "content": "E1 代表背部滤芯仓后盖没有扣紧，触发了断电保护。请重新按紧背部两侧卡扣，听到“咔哒”声扣严后就能正常开机。",
+      "tip": "现象与故障排查"
+    },
+    {
+      "textId": "t-b-faq-12",
+      "blockId": "b-faq-12",
+      "lang": "zh-CN",
+      "title": "感觉顶部吹出来的风量比以前小很多是什么原因？",
+      "content": "先检查滤芯外面的塑料包装袋是否已撕掉；若已使用较久，先用软刷清理机身下半圈进风网孔上的浮尘，仍无改善则更换新滤芯。",
+      "tip": "现象与故障排查"
+    },
+    {
+      "textId": "t-en-b-part-diagram",
+      "blockId": "b-part-diagram",
+      "lang": "en",
+      "title": "Product Structure & Part Callouts",
+      "content": "Click any numbered pin to jump directly to its description."
+    },
+    {
+      "textId": "t-en-b-sf-1",
+      "blockId": "b-sf-1",
+      "lang": "en",
+      "title": "Do not use in wet areas",
+      "content": "Never use in bathrooms, laundry rooms, or damp spaces. Do not disassemble the top cover or internal motor unit yourself."
+    },
+    {
+      "textId": "t-en-b-sf-2",
+      "blockId": "b-sf-2",
+      "lang": "en",
+      "title": "Electrical safety",
+      "content": "Use a grounded 220 V~ outlet. If the power cord is damaged or unusually hot, unplug immediately and contact support."
+    },
+    {
+      "textId": "t-en-b-sf-3",
+      "blockId": "b-sf-3",
+      "lang": "en",
+      "title": "Unplug before cleaning or moving",
+      "content": "Turn off and unplug before cleaning, replacing the filter, or moving the unit. Keep fingers and objects out of air vents. Supervise children."
+    },
+    {
+      "textId": "t-en-b-sf-4",
+      "blockId": "b-sf-4",
+      "lang": "en",
+      "title": "Leave clearance around the unit",
+      "content": "Place on a flat floor with at least 30 cm clearance around the sides and 50 cm above the top outlet, away from heaters and direct sunlight."
+    },
+    {
+      "textId": "t-en-b-sf-5",
+      "blockId": "b-sf-5",
+      "lang": "en",
+      "title": "Never wash the filter with water",
+      "content": "Washing permanently ruins the filter media. Replace with a genuine filter when dirty."
+    },
+    {
+      "textId": "t-en-b-sf-6",
+      "blockId": "b-sf-6",
+      "lang": "en",
+      "title": "Newly renovated rooms",
+      "content": "Ventilate by opening windows during the day, and run the purifier with windows closed at night for best formaldehyde removal."
+    },
+    {
+      "textId": "t-en-b-quick",
+      "blockId": "b-quick",
+      "lang": "en",
+      "title": "Get Started in 3 Steps",
+      "bullets": [
+        "Unbox, remove the plastic bag from the filter, and place the unit on flat ground.",
+        "Tap the Power key to turn on; Auto mode handles daily air cleaning.",
+        "Check the top LED ring color to see your room air quality at a glance."
+      ]
+    },
+    {
+      "textId": "t-en-b-func-setup",
+      "blockId": "b-func-setup",
+      "lang": "en",
+      "title": "Unbox & Placement",
+      "bullets": [
+        "Unpack the main unit and check accessories: unit, filter, remote control, and power cord.",
+        "Open the rear cover, take out the filter, peel off the plastic bag, and reinstall it securely.",
+        "Place the purifier on a level floor with at least 30 cm space from walls."
+      ],
+      "tip": "Running without removing the plastic bag blocks airflow and may cause overheating."
+    },
+    {
+      "textId": "t-en-b-func-power",
+      "blockId": "b-func-power",
+      "lang": "en",
+      "title": "Power On & Modes",
+      "bullets": [
+        "Plug in the power cord and tap the center Power button on top to turn on.",
+        "Tap Mode to cycle: Auto → Sleep → Turbo. Use Auto mode for everyday use.",
+        "Select Sleep mode at bedtime — the screen and LED ring turn off automatically."
+      ],
+      "tip": "Press and hold the Child Lock key for 3 seconds to lock top buttons against accidental taps."
+    },
+    {
+      "textId": "t-en-b-func-ring",
+      "blockId": "b-func-ring",
+      "lang": "en",
+      "title": "Light Ring Colors",
+      "bullets": [
+        "Green: Excellent air quality — runs quietly at low speed.",
+        "Blue: Good air quality — steady normal purification.",
+        "Amber: Moderate pollution — speeds up automatically.",
+        "Red: Heavy pollution — runs at full speed until clean."
+      ],
+      "tip": "Mist from an ultrasonic humidifier may turn the ring red; this is normal and not a fault."
+    },
+    {
+      "textId": "t-en-b-care",
+      "blockId": "b-care",
+      "lang": "en",
+      "title": "Maintenance Schedule",
+      "bullets": [
+        "Every 2–4 weeks: Vacuum dust off the outer intake grille.",
+        "Every 2 months: Gently wipe the side sensor opening with a dry cotton swab.",
+        "Every 6–12 months: Replace the composite filter."
+      ]
+    },
+    {
+      "textId": "t-en-b-func-filter",
+      "blockId": "b-func-filter",
+      "lang": "en",
+      "title": "Replace the Filter",
+      "bullets": [
+        "Replace the filter when the filter icon flashes on screen or outlet air smells stale.",
+        "Turn off and unplug, press the two rear latches, and remove the back cover.",
+        "Pull the tab to remove the used filter, then slide in a new unwrapped filter.",
+        "Close the cover until it clicks, plug in, and hold Filter Reset for 5 seconds."
+      ],
+      "tip": "If the back cover is not latched tight, the purifier stays off and displays E1."
+    },
+    {
+      "textId": "t-en-b-func-clean",
+      "blockId": "b-func-clean",
+      "lang": "en",
+      "title": "Routine Cleaning",
+      "bullets": [
+        "Turn off and unplug, then wipe the outer body and display with a soft wrung cloth.",
+        "Use a soft brush or vacuum cleaner to remove dust around the 360° intake grille.",
+        "Every 2 months, gently clean the side air sensor opening with a dry cotton swab."
+      ],
+      "tip": "Never wipe the housing with alcohol, gasoline, or harsh chemical cleaners."
+    },
+    {
+      "textId": "t-en-b-tr-1",
+      "blockId": "b-tr-1",
+      "lang": "en",
+      "title": "LED Ring Stays Red",
+      "bullets": [
+        "Check if an ultrasonic humidifier is running nearby — water mist is detected as particles.",
+        "Turn off or move the humidifier away; the ring color will recover within minutes."
+      ]
+    },
+    {
+      "textId": "t-en-b-tr-2",
+      "blockId": "b-tr-2",
+      "lang": "en",
+      "title": "Airflow Feels Weak",
+      "bullets": [
+        "Brush or vacuum dust off the lower perforated intake grille.",
+        "Check if the filter is clogged (or still wrapped in plastic) and replace if needed."
+      ]
+    },
+    {
+      "textId": "t-en-b-tr-3",
+      "blockId": "b-tr-3",
+      "lang": "en",
+      "title": "Screen Shows E1 & Will Not Start",
+      "bullets": [
+        "The rear filter chamber cover is not fully latched.",
+        "Press both sides of the rear cover until it clicks shut, then power on again."
+      ]
+    },
+    {
+      "textId": "t-en-b-ov-box",
+      "blockId": "b-ov-box",
+      "lang": "en",
+      "title": "In the Box",
+      "bullets": [
+        "Main Purifier Unit × 1",
+        "Composite Filter × 1 (pre-installed inside chamber)",
+        "Magnetic Remote Control × 1",
+        "Power Cord × 1"
+      ]
+    },
+    {
+      "textId": "t-en-b-ov-warn",
+      "blockId": "b-ov-warn",
+      "lang": "en",
+      "title": "Before First Use",
+      "content": "Open the rear cover and remove the plastic protective bag from the filter before plugging in."
+    },
+    {
+      "textId": "t-en-b-part-intro",
+      "blockId": "b-part-intro",
+      "lang": "en",
+      "content": "The purifier consists of 7 main parts. Click any part name or pin above to jump to its details."
+    },
+    {
+      "textId": "t-en-b-part-1",
+      "blockId": "b-part-1",
+      "lang": "en",
+      "title": "Top Touch Panel",
+      "position": "Top of the unit",
+      "role": "Power on/off, switch modes and fan speeds",
+      "tip": "Light touch response; never place water cups or towels on top."
+    },
+    {
+      "textId": "t-en-b-part-2",
+      "blockId": "b-part-2",
+      "lang": "en",
+      "title": "OLED Display",
+      "position": "Upper front face",
+      "role": "Shows real-time PM2.5 and filter status",
+      "tip": "Turns off automatically in Sleep mode; tap any key to wake briefly."
+    },
+    {
+      "textId": "t-en-b-part-3",
+      "blockId": "b-part-3",
+      "lang": "en",
+      "title": "Laser Air Sensor",
+      "position": "Under small flap on right side",
+      "role": "Detects airborne particles in real time",
+      "tip": "Wipe gently with a dry cotton swab every 2 months."
+    },
+    {
+      "textId": "t-en-b-part-4",
+      "blockId": "b-part-4",
+      "lang": "en",
+      "title": "Filter Chamber",
+      "position": "Lower body behind rear cover",
+      "role": "Holds the 4-layer filter to clean air",
+      "tip": "Unit stops and shows E1 if the rear cover is not closed tight."
+    },
+    {
+      "textId": "t-en-b-part-5",
+      "blockId": "b-part-5",
+      "lang": "en",
+      "title": "Brushless Fan Motor",
+      "position": "Sealed upper chamber above filter",
+      "role": "Drives quiet upward airflow",
+      "tip": "Maintenance-free internal component; do not unscrew or open."
+    },
+    {
+      "textId": "t-en-b-part-6",
+      "blockId": "b-part-6",
+      "lang": "en",
+      "title": "Power Inlet & Casters",
+      "position": "Lower back & bottom base",
+      "role": "Connects power cord; easy room rolling",
+      "tip": "Unplug before moving; never drag the unit by pulling the cord."
+    },
+    {
+      "textId": "t-en-b-part-7",
+      "blockId": "b-part-7",
+      "lang": "en",
+      "title": "Magnetic Remote",
+      "position": "Attaches magnetically to right side",
+      "role": "Convenient remote control across room",
+      "tip": "Pull out the battery tab before first use; uses a CR2032 coin cell."
+    },
+    {
+      "textId": "t-en-b-faq-01",
+      "blockId": "b-faq-01",
+      "lang": "en",
+      "title": "What must I do before turning it on for the first time?",
+      "content": "Unplug, open the rear cover, remove the filter, peel off its transparent plastic bag, and reinstall it before powering on.",
+      "tip": "Unbox & Daily Use"
+    },
+    {
+      "textId": "t-en-b-faq-02",
+      "blockId": "b-faq-02",
+      "lang": "en",
+      "title": "Where is the best place to position the purifier?",
+      "content": "Place it on a flat floor with at least 30 cm clearance around all sides and 50 cm open space above the top air outlet.",
+      "tip": "Unbox & Daily Use"
+    },
+    {
+      "textId": "t-en-b-faq-03",
+      "blockId": "b-faq-03",
+      "lang": "en",
+      "title": "Which mode should I use for everyday operation?",
+      "content": "Keep it in Auto mode during the day so fan speed adjusts automatically; switch to Sleep mode at night for dark, quiet operation.",
+      "tip": "Unbox & Daily Use"
+    },
+    {
+      "textId": "t-en-b-faq-04",
+      "blockId": "b-faq-04",
+      "lang": "en",
+      "title": "How do I lock the buttons so kids or pets do not press them?",
+      "content": "While powered on, press and hold the Child Lock button for 3 seconds to lock; hold for 3 seconds again to unlock.",
+      "tip": "Unbox & Daily Use"
+    },
+    {
+      "textId": "t-en-b-faq-05",
+      "blockId": "b-faq-05",
+      "lang": "en",
+      "title": "Why is the remote control not responding?",
+      "content": "Pull out the clear plastic battery tab on first use. If depleted later, replace with a CR2032 battery. Store it magnetically on the right side.",
+      "tip": "Unbox & Daily Use"
+    },
+    {
+      "textId": "t-en-b-faq-06",
+      "blockId": "b-faq-06",
+      "lang": "en",
+      "title": "How often do I need to replace the filter?",
+      "content": "Typically every 6–12 months. Replace it when the filter icon flashes amber on the display or when airflow develops an odor.",
+      "tip": "Filter & Cleaning"
+    },
+    {
+      "textId": "t-en-b-faq-07",
+      "blockId": "b-faq-07",
+      "lang": "en",
+      "title": "The filter icon still flashes after installing a new filter. Why?",
+      "content": "After powering on with a new filter, press and hold the Filter Reset button for 5 seconds until it beeps to reset the timer.",
+      "tip": "Filter & Cleaning"
+    },
+    {
+      "textId": "t-en-b-faq-08",
+      "blockId": "b-faq-08",
+      "lang": "en",
+      "title": "Can I wash a dirty filter with water and reuse it?",
+      "content": "No. Water permanently damages the HEPA electrostatic fibers and causes odors. Only vacuum surface dust lightly or replace with a new filter.",
+      "tip": "Filter & Cleaning"
+    },
+    {
+      "textId": "t-en-b-faq-09",
+      "blockId": "b-faq-09",
+      "lang": "en",
+      "title": "How do I clean the housing and the side air sensor?",
+      "content": "Unplug and wipe the body with a soft wrung cloth (no alcohol). Every 2 months, open the right-side sensor flap and swab gently with a dry cotton swab.",
+      "tip": "Filter & Cleaning"
+    },
+    {
+      "textId": "t-en-b-faq-10",
+      "blockId": "b-faq-10",
+      "lang": "en",
+      "title": "Why does the ring stay red when an ultrasonic humidifier is on?",
+      "content": "Tap-water mist droplets from ultrasonic humidifiers are detected as airborne particles. Turn off or move the humidifier away and readings will drop.",
+      "tip": "Troubleshooting"
+    },
+    {
+      "textId": "t-en-b-faq-11",
+      "blockId": "b-faq-11",
+      "lang": "en",
+      "title": "What does error code E1 mean on the display?",
+      "content": "E1 means the rear filter cover is not latched shut. Press both sides of the back cover until you hear a click, then press Power.",
+      "tip": "Troubleshooting"
+    },
+    {
+      "textId": "t-en-b-faq-12",
+      "blockId": "b-faq-12",
+      "lang": "en",
+      "title": "Why is the top airflow much weaker than before?",
+      "content": "First confirm the plastic wrapper was removed from the filter. Otherwise vacuum dust off the lower intake grille or replace an old clogged filter.",
+      "tip": "Troubleshooting"
+    }
+  ],
+  "manualI18n": {
+    "zh-CN": {
+      "manualId": "m-ac500",
+      "productName": "云净智能空气净化器",
+      "model": "AC-500 Pro",
+      "purpose": "适合 30–45 m² 的房间，去除 PM2.5、花粉和甲醛。",
+      "scope": "用于卧室、客厅、书房、办公室等室内干燥环境。",
+      "version": "V1.2",
+      "status": "published",
+      "highlights": [
+        {
+          "value": "400 m³/h",
+          "label": "颗粒物洁净空气量 CADR"
+        },
+        {
+          "value": "99.97%",
+          "label": "H13 级四层复合精滤"
+        },
+        {
+          "value": "32 dB(A)",
+          "label": "夜间轻音无扰睡眠档"
+        }
+      ],
+      "parameters": [
+        {
+          "name": "额定电压与频率",
+          "value": "220 V~ / 50 Hz"
+        },
+        {
+          "name": "额定输入功率",
+          "value": "45 W（待机 ≤ 1.5 W）"
+        },
+        {
+          "name": "适用净化面积",
+          "value": "30 – 45 m²"
+        },
+        {
+          "name": "颗粒物 CADR",
+          "value": "400 m³/h"
+        },
+        {
+          "name": "甲醛 CADR",
+          "value": "180 m³/h"
+        },
+        {
+          "name": "累计净化量 CCM",
+          "value": "P4 级 / F4 级（新国标最高级）"
+        },
+        {
+          "name": "运行声功率级噪音",
+          "value": "32 – 54 dB(A)"
+        },
+        {
+          "name": "工作环境温湿度",
+          "value": "5 °C – 40 °C  /  ≤ 85% RH"
+        },
+        {
+          "name": "整机外形尺寸",
+          "value": "300 × 300 × 680 mm"
+        },
+        {
+          "name": "整机净重",
+          "value": "7.5 kg（含复合滤芯）"
+        }
+      ]
+    },
+    "en": {
+      "manualId": "m-ac500",
+      "productName": "CloudPure Smart Air Purifier",
+      "model": "AC-500 Pro",
+      "purpose": "Designed for 30–45 m² rooms to remove PM2.5, pollen, and formaldehyde.",
+      "scope": "For dry indoor spaces such as bedrooms, living rooms, studies, and offices.",
+      "version": "V1.2",
+      "status": "published",
+      "highlights": [
+        {
+          "value": "400 m³/h",
+          "label": "Particle CADR Clean Air Delivery"
+        },
+        {
+          "value": "99.97%",
+          "label": "H13 4-Layer Composite Filter"
+        },
+        {
+          "value": "32 dB(A)",
+          "label": "Whisper-Quiet Sleep Mode"
+        }
+      ],
+      "parameters": [
+        {
+          "name": "Rated Voltage & Frequency",
+          "value": "220 V~ / 50 Hz"
+        },
+        {
+          "name": "Rated Input Power",
+          "value": "45 W (Standby ≤ 1.5 W)"
+        },
+        {
+          "name": "Applicable Area",
+          "value": "30 – 45 m²"
+        },
+        {
+          "name": "Particle CADR",
+          "value": "400 m³/h"
+        },
+        {
+          "name": "Formaldehyde CADR",
+          "value": "180 m³/h"
+        },
+        {
+          "name": "Cumulative Clean Mass (CCM)",
+          "value": "Grade P4 / F4 (Top Rating)"
+        },
+        {
+          "name": "Operating Noise Level",
+          "value": "32 – 54 dB(A)"
+        },
+        {
+          "name": "Operating Temp & Humidity",
+          "value": "5 °C – 40 °C  /  ≤ 85% RH"
+        },
+        {
+          "name": "Product Dimensions",
+          "value": "300 × 300 × 680 mm"
+        },
+        {
+          "name": "Net Weight",
+          "value": "7.5 kg (with filter)"
+        }
+      ]
+    }
+  }
+}
